@@ -113,12 +113,19 @@ export function Header({
             <span
               className="hidden items-center gap-1 rounded border border-slate-300/80 bg-white/80 px-1.5 py-0.5 font-mono text-[10px] text-slate-700 md:inline-flex"
               title={
-                backend.mode === "github"
-                  ? `Connected directly to GitHub (${backend.repo}@${backend.branch})`
-                  : "Local filesystem JSON storage (set GITHUB_TOKEN on Vercel for live GitHub backend)"
+                backend.mode === "upstash"
+                  ? "Connected to Upstash Redis KV on Vercel"
+                  : backend.mode === "github"
+                    ? `Connected directly to GitHub (${backend.repo}@${backend.branch})`
+                    : "Local filesystem JSON storage"
               }
             >
-              {backend.mode === "github" ? (
+              {backend.mode === "upstash" ? (
+                <>
+                  <Database className="h-2.5 w-2.5 text-teal-700" />
+                  Upstash KV · Live
+                </>
+              ) : backend.mode === "github" ? (
                 <>
                   <GitBranch className="h-2.5 w-2.5 text-teal-700" />
                   GitHub Sync · {backend.repo}

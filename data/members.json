@@ -1,29 +1,5 @@
 [
   {
-    "id": "aarav-mehta",
-    "name": "Aarav Mehta",
-    "year": 1,
-    "cfHandle": "tourist",
-    "lcUsername": "Bakerston",
-    "note": "TEST PUBLIC HANDLE — replace with your classmate's real Codeforces & LeetCode handles"
-  },
-  {
-    "id": "diya-kulkarni",
-    "name": "Diya Kulkarni",
-    "year": 1,
-    "cfHandle": "jiangly",
-    "lcUsername": "awice",
-    "note": "TEST PUBLIC HANDLE — replace with your classmate's real Codeforces & LeetCode handles"
-  },
-  {
-    "id": "kabir-verma",
-    "name": "Kabir Verma",
-    "year": 2,
-    "cfHandle": "Errichto",
-    "lcUsername": "lee215",
-    "note": "TEST PUBLIC HANDLE — replace with your classmate's real Codeforces & LeetCode handles"
-  },
-  {
     "id": "sachin-maurya",
     "name": "Sachin Maurya",
     "year": 1,

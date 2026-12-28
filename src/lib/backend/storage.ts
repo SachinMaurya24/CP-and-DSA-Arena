@@ -1,8 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
+import { Redis } from "@upstash/redis";
 
 export interface BackendInfo {
-  mode: "github" | "local";
+  mode: "upstash" | "github" | "local";
   repo: string | null;
   branch: string;
 }
@@ -16,6 +17,32 @@ interface GitHubConfig {
 
 const DATA_DIR = path.resolve(process.cwd(), "data");
 const GITHUB_API = "https://api.github.com";
+const REDIS_KEY_PREFIX = "cp:";
+
+let cachedRedisClient: Redis | null = null;
+let cachedRedisSignature: string | null = null;
+
+function getRedisClient(): Redis | null {
+  const url = (process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL)?.trim();
+  const token = (process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN)?.trim();
+
+  if (!url || !token) {
+    return null;
+  }
+
+  const signature = `${url}:${token}`;
+  if (cachedRedisClient && cachedRedisSignature === signature) {
+    return cachedRedisClient;
+  }
+
+  cachedRedisClient = new Redis({ url, token });
+  cachedRedisSignature = signature;
+  return cachedRedisClient;
+}
+
+function getRedisKey(fileName: string): string {
+  return `${REDIS_KEY_PREFIX}${fileName}`;
+}
 
 function getGitHubConfig(): GitHubConfig | null {
   const token = process.env.GITHUB_TOKEN?.trim();
@@ -30,6 +57,13 @@ function getGitHubConfig(): GitHubConfig | null {
 }
 
 export function getBackendInfo(): BackendInfo {
+  if (getRedisClient()) {
+    return {
+      mode: "upstash",
+      repo: "Upstash KV",
+      branch: "redis",
+    };
+  }
   const gh = getGitHubConfig();
   if (gh) {
     return {
@@ -89,10 +123,24 @@ function writeLocalJson(fileName: string, data: unknown): void {
 
 /**
  * Reads a JSON file from data/<fileName>.
- * In GitHub mode, fetches the latest committed version from the configured branch,
- * falling back to local disk if unavailable.
+ * Priority: Upstash Redis KV -> GitHub API -> local disk fallback.
  */
 export async function readDataJson<T>(fileName: string, fallback: T): Promise<T> {
+  const redis = getRedisClient();
+  if (redis) {
+    try {
+      const value = await redis.get<T>(getRedisKey(fileName));
+      if (value !== null && value !== undefined) {
+        return value;
+      }
+      // First boot before keys are seeded: fall back to bundled data/*.json
+      return readLocalJson(fileName, fallback);
+    } catch (err) {
+      console.warn(`[storage] Upstash read error for ${fileName}, falling back to local:`, err);
+      return readLocalJson(fileName, fallback);
+    }
+  }
+
   const gh = getGitHubConfig();
   if (!gh) {
     return readLocalJson(fileName, fallback);
@@ -229,6 +277,7 @@ async function commitFilesToGitHub(
 
 /**
  * Persists one or more data/*.json files.
+ * - In Upstash mode: writes all updated keys atomically with MSET.
  * - In GitHub mode: commits atomically to GitHub (and best-effort mirrors locally if writable).
  * - In local mode: writes atomically to data/*.json on disk.
  */
@@ -236,6 +285,18 @@ export async function writeDataFiles(
   files: Record<string, unknown>,
   commitMessage: string
 ): Promise<BackendInfo> {
+  const redis = getRedisClient();
+  if (redis) {
+    const entries: Record<string, unknown> = {};
+    for (const [fileName, payload] of Object.entries(files)) {
+      entries[getRedisKey(fileName)] = payload;
+    }
+    if (Object.keys(entries).length > 0) {
+      await redis.mset(entries);
+    }
+    return getBackendInfo();
+  }
+
   const gh = getGitHubConfig();
 
   if (gh) {

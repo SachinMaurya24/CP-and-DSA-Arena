@@ -214,7 +214,11 @@ export function JoinModal({ open, backend, onClose, onSuccess }: JoinModalProps)
             At least one handle is required. We immediately pull your public submissions and save
             your profile to{" "}
             <span className="font-mono text-slate-700">
-              {backend.mode === "github" ? `GitHub (${backend.repo})` : "data/members.json"}
+              {backend.mode === "upstash"
+                ? "Upstash KV database"
+                : backend.mode === "github"
+                  ? `GitHub (${backend.repo})`
+                  : "data/members.json"}
             </span>
             .
           </p>
