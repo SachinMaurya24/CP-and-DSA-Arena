@@ -74,13 +74,13 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
       />
 
       <main className="mx-auto max-w-6xl px-5 py-9 sm:px-8 sm:py-12">
-        <section className="grid gap-8 border-b border-slate-200 pb-9 md:grid-cols-[1.2fr_.8fr] md:items-end">
+        <section className="grid gap-8 rounded-3xl border border-slate-200 bg-[#eef2f7] p-6 sm:p-9 md:grid-cols-[1.15fr_.85fr] md:items-end">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[.16em] text-slate-500">Community leaderboard</p>
-            <h2 className="mt-3 max-w-2xl font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
+            <p className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[.16em] text-slate-600"><span className="h-2 w-2 rounded-sm bg-signal" /> Community leaderboard <span className="font-mono text-slate-400">/ WEEKLY</span></p>
+            <h2 className="mt-4 max-w-2xl font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
               Good work adds up.
             </h2>
-            <p className="mt-3 max-w-lg text-base leading-7 text-slate-600">
+            <p className="mt-3 max-w-lg text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
               A shared record of the problems we solve, the streaks we build, and the progress we make together.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
@@ -93,10 +93,10 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
             </div>
           </div>
 
-          <div className="grid grid-cols-3 gap-4 border-t border-slate-200 pt-5 md:border-l md:border-t-0 md:pl-7 md:pt-0">
-            <div><p className="text-xs text-slate-500">Members</p><p className="mt-1 text-2xl font-semibold tabular-nums">{data.summary.totalMembers}</p></div>
-            <div><p className="text-xs text-slate-500">Active today</p><p className="mt-1 text-2xl font-semibold tabular-nums">{data.summary.activeTodayCount}</p></div>
-            <div><p className="text-xs text-slate-500">XP this week</p><p className="mt-1 text-2xl font-semibold tabular-nums">{data.summary.totalXpWeek}</p></div>
+          <div className="grid grid-cols-3 border-t border-slate-300/80 pt-5 md:border-l md:border-t-0 md:pl-7 md:pt-0">
+            <div className="pr-2"><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Members</p><p className="mt-2 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">{data.summary.totalMembers}</p></div>
+            <div className="border-l border-slate-300/80 px-3"><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Active today</p><p className="mt-2 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">{data.summary.activeTodayCount}</p></div>
+            <div className="border-l border-slate-300/80 pl-3"><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">XP this week</p><p className="mt-2 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">{data.summary.totalXpWeek}</p></div>
           </div>
         </section>
 

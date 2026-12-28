@@ -13,30 +13,24 @@ interface PodiumCardsProps {
 const RANK_STYLE = [
   {
     code: "01",
-    label: "Weekly Leader",
-    title: "XP Overlord",
-    border: "border-amber-600/25",
-    accentBar: "from-amber-600 via-amber-500 to-amber-700",
-    badge: "bg-amber-50 text-amber-800 border-amber-600/25",
+    label: "1st place",
+    border: "border-amber-300",
+    badge: "bg-amber-50 text-amber-800",
     spark: "#B45309",
   },
   {
     code: "02",
-    label: "Runner-Up",
-    title: "Bug Whisperer",
-    border: "border-signal/25",
-    accentBar: "from-signal via-sky-700 to-slate-500",
-    badge: "bg-blue-50 text-signal border-signal/25",
-    spark: "#1E40AF",
+    label: "2nd place",
+    border: "border-slate-200",
+    badge: "bg-slate-100 text-slate-700",
+    spark: "#475569",
   },
   {
     code: "03",
-    label: "Third Place",
-    title: "Algo Goblin",
-    border: "border-orange-700/25",
-    accentBar: "from-orange-700 to-amber-600",
-    badge: "bg-orange-50 text-orange-800 border-orange-700/25",
-    spark: "#C2410C",
+    label: "3rd place",
+    border: "border-slate-200",
+    badge: "bg-slate-100 text-slate-700",
+    spark: "#64748B",
   },
 ];
 
@@ -62,45 +56,33 @@ export function PodiumCards({ members, onSelectMember }: PodiumCardsProps) {
             key={member.id}
             type="button"
             onClick={() => onSelectMember(member.id)}
-            className={`panel-obsidian panel-obsidian-hover group relative flex flex-col justify-between overflow-hidden rounded-2xl border p-4 text-left ${style.border}`}
+            className={`panel-obsidian panel-obsidian-hover group flex min-h-[190px] flex-col justify-between rounded-2xl border p-5 text-left ${style.border}`}
           >
-            {/* Precision top accent bar */}
-            <div
-              className={`absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r ${style.accentBar}`}
-            />
-
-            <div className="flex items-start justify-between gap-2">
-              <div className="flex items-center gap-2.5">
+            <div className="flex items-start justify-between gap-3">
+              <div className="flex min-w-0 items-center gap-3">
                 <span
-                  className={`inline-flex h-8 w-8 items-center justify-center rounded-lg border font-mono text-xs font-bold tabular-nums ${style.badge}`}
+                  className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl font-mono text-sm font-bold tabular-nums ${style.badge}`}
                 >
                   {style.code}
                 </span>
                 <div className="min-w-0">
-                  <div className="flex items-center gap-1.5">
-                    <span className="truncate font-display text-base font-semibold tracking-tight text-slate-900">
-                      {member.name}
-                    </span>
-                    {member.isNewPersonalBest && (
-                      <Sparkles className="h-3.5 w-3.5 shrink-0 text-amber-600" />
-                    )}
+                  <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-500">{style.label}</p>
+                  <div className="mt-0.5 flex items-center gap-1.5">
+                    <span className="truncate font-display text-lg font-semibold tracking-tight text-slate-900">{member.name}</span>
+                    {member.isNewPersonalBest && <Sparkles aria-label="New personal best" className="h-3.5 w-3.5 shrink-0 text-amber-600" />}
                   </div>
-                  <p className="font-mono text-[10px] uppercase tracking-wider text-slate-500">
-                    {style.label} · {style.title} · Y{member.year}
-                  </p>
                 </div>
               </div>
-
-              {idx === 0 && <Trophy className="h-4 w-4 shrink-0 text-amber-600" />}
+              {idx === 0 && <Trophy aria-hidden="true" className="mt-1 h-4 w-4 shrink-0 text-amber-600" />}
             </div>
 
             <div className="mt-4 flex items-end justify-between gap-3">
               <div>
                 <div className="flex items-baseline gap-1.5">
-                  <span className="font-mono text-2xl font-bold text-slate-900 tabular-nums">
+                  <span className="font-mono text-3xl font-semibold tracking-tight text-slate-900 tabular-nums">
                     {member.xp.week}
                   </span>
-                  <span className="font-mono text-[11px] text-slate-500">XP / wk</span>
+                  <span className="font-mono text-xs text-slate-500">weekly XP</span>
                 </div>
                 <div className="mt-1 flex flex-wrap items-center gap-2 font-mono text-[11px] text-slate-500 tabular-nums">
                   <span>{member.solved.week} solved</span>
@@ -122,15 +104,15 @@ export function PodiumCards({ members, onSelectMember }: PodiumCardsProps) {
               </div>
             </div>
 
-            <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-slate-100 pt-2.5 font-mono text-[10px]">
+            <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-slate-100 pt-3 font-mono text-[10px]">
               {member.cfHandle && (
-                <span className="rounded bg-sky-50 px-1.5 py-0.5 text-sky-800 ring-1 ring-inset ring-sky-700/15">
+                <span className="rounded-md bg-slate-50 px-2 py-1 text-slate-600">
                   CF {member.cfHandle}
                   {member.cfRating !== null ? ` · ${member.cfRating}` : ""}
                 </span>
               )}
               {member.lcUsername && (
-                <span className="rounded bg-teal-50 px-1.5 py-0.5 text-teal-800 ring-1 ring-inset ring-teal-700/15">
+                <span className="rounded-md bg-slate-50 px-2 py-1 text-slate-600">
                   LC {member.lcUsername}
                   {member.lcTotalSolved !== null ? ` · ${member.lcTotalSolved}` : ""}
                 </span>
