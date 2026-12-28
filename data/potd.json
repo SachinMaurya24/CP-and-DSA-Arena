@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-28",
+  "beginner": {
+    "title": "Watermelon",
+    "platform": "codeforces",
+    "problemId": "4A",
+    "url": "https://codeforces.com/problemset/problem/4/A",
+    "difficulty": "800"
+  },
+  "challenge": {
+    "title": "Two Sum",
+    "platform": "leetcode",
+    "problemId": "two-sum",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "difficulty": "Easy"
+  }
+}

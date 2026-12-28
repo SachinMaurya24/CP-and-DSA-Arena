@@ -1,0 +1,3249 @@
+{
+  "generatedAt": "2026-12-28T13:32:14.281Z",
+  "istDate": "2026-12-28",
+  "weekStart": "2026-12-28",
+  "syncStatus": {
+    "lastSuccessfulSync": "2026-12-28T13:32:14.281Z",
+    "status": "ok",
+    "cfApiOk": true,
+    "lcApiOk": true,
+    "warnings": [],
+    "cfErrors": [],
+    "lcErrors": []
+  },
+  "potd": {
+    "date": "2026-12-28",
+    "beginner": {
+      "title": "Watermelon",
+      "platform": "codeforces",
+      "problemId": "4A",
+      "url": "https://codeforces.com/problemset/problem/4/A",
+      "difficulty": "800"
+    },
+    "challenge": {
+      "title": "Two Sum",
+      "platform": "leetcode",
+      "problemId": "two-sum",
+      "url": "https://leetcode.com/problems/two-sum/",
+      "difficulty": "Easy"
+    },
+    "beginnerSolvedBy": [],
+    "challengeSolvedBy": [],
+    "beginnerSolvedByIds": [],
+    "challengeSolvedByIds": []
+  },
+  "summary": {
+    "totalMembers": 4,
+    "activeTodayCount": 1,
+    "activeTodayNames": [
+      "Aarav Mehta"
+    ],
+    "activeThisWeekCount": 1,
+    "weeklyParticipationPct": 25,
+    "totalSolvedAllTime": 362,
+    "totalXpToday": 4,
+    "totalXpWeek": 4
+  },
+  "awards": {
+    "weeklyMvp": {
+      "id": "aarav-mehta",
+      "name": "Aarav Mehta",
+      "value": 4,
+      "label": "4 XP",
+      "subtitle": "2 solved this week"
+    },
+    "biggestClimber": null,
+    "ironStreak": {
+      "id": "aarav-mehta",
+      "name": "Aarav Mehta",
+      "value": 8,
+      "label": "8d streak",
+      "subtitle": "Longest: 8d"
+    },
+    "personalBest": {
+      "id": "diya-kulkarni",
+      "name": "Diya Kulkarni",
+      "value": 205,
+      "label": "205 XP PB",
+      "subtitle": "All-time weekly high"
+    },
+    "consistencyAward": {
+      "id": "aarav-mehta",
+      "name": "Aarav Mehta",
+      "value": 1,
+      "label": "1/7 days",
+      "subtitle": "4 XP earned"
+    },
+    "comebackAward": null
+  },
+  "members": [
+    {
+      "id": "aarav-mehta",
+      "name": "Aarav Mehta",
+      "year": 1,
+      "cfHandle": "tourist",
+      "lcUsername": "Bakerston",
+      "cfRating": 3408,
+      "cfMaxRating": 4009,
+      "cfRank": "legendary grandmaster",
+      "lcTotalSolved": 3930,
+      "lcEasySolved": 983,
+      "lcMediumSolved": 2165,
+      "lcHardSolved": 782,
+      "xp": {
+        "today": 4,
+        "week": 4,
+        "prevWeek": 50,
+        "month": 65.5,
+        "allTime": 2142.5,
+        "cfToday": 0,
+        "cfWeek": 0,
+        "cfMonth": 11.5,
+        "cfAllTime": 2088.5,
+        "lcToday": 4,
+        "lcWeek": 4,
+        "lcMonth": 54,
+        "lcAllTime": 54,
+        "bonusToday": 0,
+        "rawBonusToday": 0,
+        "bonusCappedToday": false,
+        "diminishingReducedToday": false
+      },
+      "solved": {
+        "today": 2,
+        "week": 2,
+        "prevWeek": 17,
+        "month": 27,
+        "allTime": 91,
+        "cfToday": 0,
+        "cfWeek": 0,
+        "cfMonth": 8,
+        "cfAllTime": 72,
+        "lcToday": 2,
+        "lcWeek": 2,
+        "lcMonth": 19,
+        "lcAllTime": 19
+      },
+      "difficultyBreakdown": {
+        "cf": {
+          "le1000": 19,
+          "r1100_1300": 6,
+          "r1400_1500": 5,
+          "r1600_1800": 9,
+          "r1900Plus": 33
+        },
+        "lc": {
+          "easy": 6,
+          "medium": 10,
+          "hard": 3
+        }
+      },
+      "personalBestWeeklyXp": 70,
+      "isNewPersonalBest": false,
+      "activeDaysThisWeek": 1,
+      "contestsParticipated": 312,
+      "streak": {
+        "current": 8,
+        "longest": 8,
+        "activeToday": true
+      },
+      "activityCalendar": [
+        {
+          "date": "2026-10-06",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-07",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-08",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-09",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-10",
+          "count": 7,
+          "xp": 56
+        },
+        {
+          "date": "2026-10-11",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-12",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-13",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-14",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-15",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-16",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-17",
+          "count": 9,
+          "xp": 69
+        },
+        {
+          "date": "2026-10-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-19",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-20",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-21",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-22",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-23",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-24",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-25",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-26",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-27",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-28",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-29",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-30",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-31",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-01",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-02",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-03",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-04",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-05",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-06",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-07",
+          "count": 5,
+          "xp": 50
+        },
+        {
+          "date": "2026-11-08",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-09",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-10",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-11",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-17",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-22",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-23",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-07",
+          "count": 8,
+          "xp": 11.5
+        },
+        {
+          "date": "2026-12-08",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-09",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-11",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-12",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-13",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-14",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-15",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-17",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-19",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 6,
+          "xp": 19
+        },
+        {
+          "date": "2026-12-22",
+          "count": 4,
+          "xp": 11
+        },
+        {
+          "date": "2026-12-23",
+          "count": 2,
+          "xp": 9
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1,
+          "xp": 3
+        },
+        {
+          "date": "2026-12-25",
+          "count": 1,
+          "xp": 3
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1,
+          "xp": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 2,
+          "xp": 4
+        },
+        {
+          "date": "2026-12-28",
+          "count": 2,
+          "xp": 4
+        }
+      ],
+      "milestones": [
+        "First Solve",
+        "25+ Synced Solves",
+        "50+ Synced Solves",
+        "3-Day Streak",
+        "7-Day Iron Streak",
+        "Contest Fighter",
+        "10+ Contests",
+        "1400+ CF Crusher",
+        "LC Hard Slayer"
+      ],
+      "recentSubmissions": [
+        {
+          "problemKey": "leetcode:maximum-reachable-level",
+          "platform": "leetcode",
+          "problemId": "maximum-reachable-level",
+          "title": "Maximum Reachable Level",
+          "url": "https://leetcode.com/problems/maximum-reachable-level/",
+          "rating": null,
+          "difficulty": "Easy",
+          "timestamp": 1798430269000,
+          "istDate": "2026-12-28",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:minimum-lights-to-illuminate-a-road",
+          "platform": "leetcode",
+          "problemId": "minimum-lights-to-illuminate-a-road",
+          "title": "Minimum Lights to Illuminate a Road",
+          "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1798428368000,
+          "istDate": "2026-12-28",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:minimum-cost-to-buy-apples",
+          "platform": "leetcode",
+          "problemId": "minimum-cost-to-buy-apples",
+          "title": "Minimum Cost to Buy Apples",
+          "url": "https://leetcode.com/problems/minimum-cost-to-buy-apples/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1798334401000,
+          "istDate": "2026-12-27",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:traffic-signal-color",
+          "platform": "leetcode",
+          "problemId": "traffic-signal-color",
+          "title": "Traffic Signal Color",
+          "url": "https://leetcode.com/problems/traffic-signal-color/",
+          "rating": null,
+          "difficulty": "Easy",
+          "timestamp": 1798334393000,
+          "istDate": "2026-12-27",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:toggle-light-bulbs",
+          "platform": "leetcode",
+          "problemId": "toggle-light-bulbs",
+          "title": "Toggle Light Bulbs",
+          "url": "https://leetcode.com/problems/toggle-light-bulbs/",
+          "rating": null,
+          "difficulty": "Easy",
+          "timestamp": 1798308032000,
+          "istDate": "2026-12-26",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:bulb-switcher-ii",
+          "platform": "leetcode",
+          "problemId": "bulb-switcher-ii",
+          "title": "Bulb Switcher II",
+          "url": "https://leetcode.com/problems/bulb-switcher-ii/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1798159682000,
+          "istDate": "2026-12-25",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:bulb-switcher",
+          "platform": "leetcode",
+          "problemId": "bulb-switcher",
+          "title": "Bulb Switcher",
+          "url": "https://leetcode.com/problems/bulb-switcher/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1798083446000,
+          "istDate": "2026-12-24",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:total-appeal-of-a-string",
+          "platform": "leetcode",
+          "problemId": "total-appeal-of-a-string",
+          "title": "Total Appeal of A String",
+          "url": "https://leetcode.com/problems/total-appeal-of-a-string/",
+          "rating": null,
+          "difficulty": "Hard",
+          "timestamp": 1798004667000,
+          "istDate": "2026-12-23",
+          "baseXp": 6,
+          "effectiveXp": 6,
+          "bonusXp": 0,
+          "xpEarned": 6,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:minimize-the-maximum-value-of-gcd-connected-array",
+          "platform": "leetcode",
+          "problemId": "minimize-the-maximum-value-of-gcd-connected-array",
+          "title": "Minimize the Maximum Value of GCD-Connected Array",
+          "url": "https://leetcode.com/problems/minimize-the-maximum-value-of-gcd-connected-array/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1797975779000,
+          "istDate": "2026-12-23",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": [
+            "Diya Kulkarni"
+          ]
+        },
+        {
+          "problemKey": "leetcode:count-rotations-with-exactly-k-equal-adjacent-pairs",
+          "platform": "leetcode",
+          "problemId": "count-rotations-with-exactly-k-equal-adjacent-pairs",
+          "title": "Count Rotations With Exactly K Equal Adjacent Pairs",
+          "url": "https://leetcode.com/problems/count-rotations-with-exactly-k-equal-adjacent-pairs/",
+          "rating": null,
+          "difficulty": "Easy",
+          "timestamp": 1797905448000,
+          "istDate": "2026-12-22",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:minimum-deletions-for-at-most-k-distinct-characters",
+          "platform": "leetcode",
+          "problemId": "minimum-deletions-for-at-most-k-distinct-characters",
+          "title": "Minimum Deletions for At Most K Distinct Characters",
+          "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+          "rating": null,
+          "difficulty": "Easy",
+          "timestamp": 1797898924000,
+          "istDate": "2026-12-22",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:shortest-path-to-get-all-keys",
+          "platform": "leetcode",
+          "problemId": "shortest-path-to-get-all-keys",
+          "title": "Shortest Path to Get All Keys",
+          "url": "https://leetcode.com/problems/shortest-path-to-get-all-keys/",
+          "rating": null,
+          "difficulty": "Hard",
+          "timestamp": 1797883792000,
+          "istDate": "2026-12-22",
+          "baseXp": 6,
+          "effectiveXp": 6,
+          "bonusXp": 0,
+          "xpEarned": 6,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:course-schedule",
+          "platform": "leetcode",
+          "problemId": "course-schedule",
+          "title": "Course Schedule",
+          "url": "https://leetcode.com/problems/course-schedule/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1797882505000,
+          "istDate": "2026-12-22",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:split-bst",
+          "platform": "leetcode",
+          "problemId": "split-bst",
+          "title": "Split BST",
+          "url": "https://leetcode.com/problems/split-bst/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1797826465000,
+          "istDate": "2026-12-21",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:check-if-an-original-string-exists-given-two-encoded-strings",
+          "platform": "leetcode",
+          "problemId": "check-if-an-original-string-exists-given-two-encoded-strings",
+          "title": "Check if an Original String Exists Given Two Encoded Strings",
+          "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+          "rating": null,
+          "difficulty": "Hard",
+          "timestamp": 1797826450000,
+          "istDate": "2026-12-21",
+          "baseXp": 6,
+          "effectiveXp": 6,
+          "bonusXp": 0,
+          "xpEarned": 6,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        }
+      ]
+    },
+    {
+      "id": "diya-kulkarni",
+      "name": "Diya Kulkarni",
+      "year": 1,
+      "cfHandle": "jiangly",
+      "lcUsername": "awice",
+      "cfRating": 3640,
+      "cfMaxRating": 4039,
+      "cfRank": "legendary grandmaster",
+      "lcTotalSolved": 3269,
+      "lcEasySolved": 804,
+      "lcMediumSolved": 1702,
+      "lcHardSolved": 763,
+      "xp": {
+        "today": 0,
+        "week": 0,
+        "prevWeek": 18,
+        "month": 30,
+        "allTime": 1858.5,
+        "cfToday": 0,
+        "cfWeek": 0,
+        "cfMonth": 24,
+        "cfAllTime": 1796.5,
+        "lcToday": 0,
+        "lcWeek": 0,
+        "lcMonth": 6,
+        "lcAllTime": 62,
+        "bonusToday": 0,
+        "rawBonusToday": 0,
+        "bonusCappedToday": false,
+        "diminishingReducedToday": false
+      },
+      "solved": {
+        "today": 0,
+        "week": 0,
+        "prevWeek": 2,
+        "month": 3,
+        "allTime": 112,
+        "cfToday": 0,
+        "cfWeek": 0,
+        "cfMonth": 2,
+        "cfAllTime": 92,
+        "lcToday": 0,
+        "lcWeek": 0,
+        "lcMonth": 1,
+        "lcAllTime": 20
+      },
+      "difficultyBreakdown": {
+        "cf": {
+          "le1000": 22,
+          "r1100_1300": 9,
+          "r1400_1500": 4,
+          "r1600_1800": 7,
+          "r1900Plus": 50
+        },
+        "lc": {
+          "easy": 5,
+          "medium": 11,
+          "hard": 4
+        }
+      },
+      "personalBestWeeklyXp": 205,
+      "isNewPersonalBest": false,
+      "activeDaysThisWeek": 0,
+      "contestsParticipated": 200,
+      "streak": {
+        "current": 1,
+        "longest": 5,
+        "activeToday": false
+      },
+      "activityCalendar": [
+        {
+          "date": "2026-10-06",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-07",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-08",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-09",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-10",
+          "count": 7,
+          "xp": 56
+        },
+        {
+          "date": "2026-10-11",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-12",
+          "count": 2,
+          "xp": 4
+        },
+        {
+          "date": "2026-10-13",
+          "count": 5,
+          "xp": 46
+        },
+        {
+          "date": "2026-10-14",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "xp": 12
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "xp": 12
+        },
+        {
+          "date": "2026-10-17",
+          "count": 17,
+          "xp": 123
+        },
+        {
+          "date": "2026-10-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-19",
+          "count": 5,
+          "xp": 66
+        },
+        {
+          "date": "2026-10-20",
+          "count": 8,
+          "xp": 43
+        },
+        {
+          "date": "2026-10-21",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-22",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-23",
+          "count": 1,
+          "xp": 12
+        },
+        {
+          "date": "2026-10-24",
+          "count": 7,
+          "xp": 64
+        },
+        {
+          "date": "2026-10-25",
+          "count": 7,
+          "xp": 20
+        },
+        {
+          "date": "2026-10-26",
+          "count": 1,
+          "xp": 12
+        },
+        {
+          "date": "2026-10-27",
+          "count": 7,
+          "xp": 64
+        },
+        {
+          "date": "2026-10-28",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-29",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-30",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-31",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-01",
+          "count": 4,
+          "xp": 13
+        },
+        {
+          "date": "2026-11-02",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-03",
+          "count": 3,
+          "xp": 36
+        },
+        {
+          "date": "2026-11-04",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-05",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-06",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-07",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-08",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-09",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-10",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-11",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 1,
+          "xp": 12
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-17",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 3,
+          "xp": 36
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-22",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-23",
+          "count": 7,
+          "xp": 9.5
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-07",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-08",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-09",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 1,
+          "xp": 12
+        },
+        {
+          "date": "2026-12-11",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-12",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-13",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-14",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-15",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-17",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-19",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-22",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-25",
+          "count": 1,
+          "xp": 12
+        },
+        {
+          "date": "2026-12-26",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 1,
+          "xp": 6
+        },
+        {
+          "date": "2026-12-28",
+          "count": 0,
+          "xp": 0
+        }
+      ],
+      "milestones": [
+        "First Solve",
+        "25+ Synced Solves",
+        "50+ Synced Solves",
+        "3-Day Streak",
+        "Contest Fighter",
+        "10+ Contests",
+        "1400+ CF Crusher",
+        "LC Hard Slayer"
+      ],
+      "recentSubmissions": [
+        {
+          "problemKey": "leetcode:number-of-subarrays-with-bitwise-and-equal-to-gcd-ii",
+          "platform": "leetcode",
+          "problemId": "number-of-subarrays-with-bitwise-and-equal-to-gcd-ii",
+          "title": "Number of Subarrays With Bitwise AND Equal to GCD II",
+          "url": "https://leetcode.com/problems/number-of-subarrays-with-bitwise-and-equal-to-gcd-ii/",
+          "rating": null,
+          "difficulty": "Hard",
+          "timestamp": 1798394964000,
+          "istDate": "2026-12-27",
+          "baseXp": 6,
+          "effectiveXp": 6,
+          "bonusXp": 0,
+          "xpEarned": 6,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2161H",
+          "platform": "codeforces",
+          "problemId": "2161H",
+          "title": "Cycle Sort",
+          "url": "https://codeforces.com/problemset/problem/2161/H",
+          "rating": 3500,
+          "difficulty": "3500",
+          "timestamp": 1798199587000,
+          "istDate": "2026-12-25",
+          "baseXp": 12,
+          "effectiveXp": 12,
+          "bonusXp": 0,
+          "xpEarned": 12,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2119F",
+          "platform": "codeforces",
+          "problemId": "2119F",
+          "title": "Volcanic Eruptions",
+          "url": "https://codeforces.com/problemset/problem/2119/F",
+          "rating": 3300,
+          "difficulty": "3300",
+          "timestamp": 1796921602000,
+          "istDate": "2026-12-10",
+          "baseXp": 12,
+          "effectiveXp": 12,
+          "bonusXp": 0,
+          "xpEarned": 12,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2287E2",
+          "platform": "codeforces",
+          "problemId": "2287E2",
+          "title": "Marisa Kirisame and the Game (Hard Version)",
+          "url": "https://codeforces.com/problemset/problem/2287/E2",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1795415727000,
+          "istDate": "2026-11-23",
+          "baseXp": 1,
+          "effectiveXp": 0.5,
+          "bonusXp": 0.5,
+          "xpEarned": 1,
+          "isDiminished": true,
+          "isPotd": false,
+          "isUpsolve": true,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2287E1",
+          "platform": "codeforces",
+          "problemId": "2287E1",
+          "title": "Marisa Kirisame and the Game (Easy Version)",
+          "url": "https://codeforces.com/problemset/problem/2287/E1",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1795415724000,
+          "istDate": "2026-11-23",
+          "baseXp": 1,
+          "effectiveXp": 0.5,
+          "bonusXp": 0.5,
+          "xpEarned": 1,
+          "isDiminished": true,
+          "isPotd": false,
+          "isUpsolve": true,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2287D",
+          "platform": "codeforces",
+          "problemId": "2287D",
+          "title": "Patchouli Knowledge and the String",
+          "url": "https://codeforces.com/problemset/problem/2287/D",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1795381212000,
+          "istDate": "2026-11-23",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0.5,
+          "xpEarned": 1.5,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": true,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2287C",
+          "platform": "codeforces",
+          "problemId": "2287C",
+          "title": "Cirno and the Math Problem",
+          "url": "https://codeforces.com/problemset/problem/2287/C",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1795380212000,
+          "istDate": "2026-11-23",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0.5,
+          "xpEarned": 1.5,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": true,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2287B",
+          "platform": "codeforces",
+          "problemId": "2287B",
+          "title": "Satori Komeiji and the Metro",
+          "url": "https://codeforces.com/problemset/problem/2287/B",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1795380009000,
+          "istDate": "2026-11-23",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0.5,
+          "xpEarned": 1.5,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": true,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2287A2",
+          "platform": "codeforces",
+          "problemId": "2287A2",
+          "title": "Yukari Yakumo and the Boundary Stones (Hard Version)",
+          "url": "https://codeforces.com/problemset/problem/2287/A2",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1795379664000,
+          "istDate": "2026-11-23",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0.5,
+          "xpEarned": 1.5,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": true,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2287A1",
+          "platform": "codeforces",
+          "problemId": "2287A1",
+          "title": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+          "url": "https://codeforces.com/problemset/problem/2287/A1",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1795378172000,
+          "istDate": "2026-11-23",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0.5,
+          "xpEarned": 1.5,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": true,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2096H",
+          "platform": "codeforces",
+          "problemId": "2096H",
+          "title": "Wonderful XOR Problem",
+          "url": "https://codeforces.com/problemset/problem/2096/H",
+          "rating": 3200,
+          "difficulty": "3200",
+          "timestamp": 1795155339000,
+          "istDate": "2026-11-20",
+          "baseXp": 12,
+          "effectiveXp": 12,
+          "bonusXp": 0,
+          "xpEarned": 12,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2150G",
+          "platform": "codeforces",
+          "problemId": "2150G",
+          "title": "Counting Is Fun: The Finale",
+          "url": "https://codeforces.com/problemset/problem/2150/G",
+          "rating": 3500,
+          "difficulty": "3500",
+          "timestamp": 1795122585000,
+          "istDate": "2026-11-20",
+          "baseXp": 12,
+          "effectiveXp": 12,
+          "bonusXp": 0,
+          "xpEarned": 12,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2180G",
+          "platform": "codeforces",
+          "problemId": "2180G",
+          "title": "Balance",
+          "url": "https://codeforces.com/problemset/problem/2180/G",
+          "rating": 3500,
+          "difficulty": "3500",
+          "timestamp": 1795118868000,
+          "istDate": "2026-11-20",
+          "baseXp": 12,
+          "effectiveXp": 12,
+          "bonusXp": 0,
+          "xpEarned": 12,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2230F",
+          "platform": "codeforces",
+          "problemId": "2230F",
+          "title": "Game on Growing Tree",
+          "url": "https://codeforces.com/problemset/problem/2230/F",
+          "rating": 2700,
+          "difficulty": "2700",
+          "timestamp": 1794515132000,
+          "istDate": "2026-11-13",
+          "baseXp": 12,
+          "effectiveXp": 12,
+          "bonusXp": 0,
+          "xpEarned": 12,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2122E",
+          "platform": "codeforces",
+          "problemId": "2122E",
+          "title": "Greedy Grid Counting",
+          "url": "https://codeforces.com/problemset/problem/2122/E",
+          "rating": 2600,
+          "difficulty": "2600",
+          "timestamp": 1793729968000,
+          "istDate": "2026-11-03",
+          "baseXp": 12,
+          "effectiveXp": 12,
+          "bonusXp": 0,
+          "xpEarned": 12,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        }
+      ]
+    },
+    {
+      "id": "kabir-verma",
+      "name": "Kabir Verma",
+      "year": 2,
+      "cfHandle": "Errichto",
+      "lcUsername": "lee215",
+      "cfRating": 2642,
+      "cfMaxRating": 3053,
+      "cfRank": "international grandmaster",
+      "lcTotalSolved": 723,
+      "lcEasySolved": 129,
+      "lcMediumSolved": 436,
+      "lcHardSolved": 158,
+      "xp": {
+        "today": 0,
+        "week": 0,
+        "prevWeek": 0,
+        "month": 47,
+        "allTime": 1161,
+        "cfToday": 0,
+        "cfWeek": 0,
+        "cfMonth": 0,
+        "cfAllTime": 1098,
+        "lcToday": 0,
+        "lcWeek": 0,
+        "lcMonth": 47,
+        "lcAllTime": 63,
+        "bonusToday": 0,
+        "rawBonusToday": 0,
+        "bonusCappedToday": false,
+        "diminishingReducedToday": false
+      },
+      "solved": {
+        "today": 0,
+        "week": 0,
+        "prevWeek": 0,
+        "month": 14,
+        "allTime": 85,
+        "cfToday": 0,
+        "cfWeek": 0,
+        "cfMonth": 0,
+        "cfAllTime": 66,
+        "lcToday": 0,
+        "lcWeek": 0,
+        "lcMonth": 14,
+        "lcAllTime": 19
+      },
+      "difficultyBreakdown": {
+        "cf": {
+          "le1000": 20,
+          "r1100_1300": 14,
+          "r1400_1500": 6,
+          "r1600_1800": 8,
+          "r1900Plus": 18
+        },
+        "lc": {
+          "easy": 3,
+          "medium": 12,
+          "hard": 4
+        }
+      },
+      "personalBestWeeklyXp": 75,
+      "isNewPersonalBest": false,
+      "activeDaysThisWeek": 0,
+      "contestsParticipated": 138,
+      "streak": {
+        "current": 0,
+        "longest": 3,
+        "activeToday": false
+      },
+      "activityCalendar": [
+        {
+          "date": "2026-10-06",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-07",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-08",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-09",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-10",
+          "count": 6,
+          "xp": 44
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "xp": 18
+        },
+        {
+          "date": "2026-10-12",
+          "count": 4,
+          "xp": 44
+        },
+        {
+          "date": "2026-10-13",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-14",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-15",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-16",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-17",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-19",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-20",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-21",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-22",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-23",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-24",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-25",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-26",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-27",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-28",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-29",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-30",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-31",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-01",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-02",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-03",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-04",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-05",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-06",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-07",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-08",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-09",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-10",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-11",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-17",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-21",
+          "count": 1,
+          "xp": 3
+        },
+        {
+          "date": "2026-11-22",
+          "count": 4,
+          "xp": 13
+        },
+        {
+          "date": "2026-11-23",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 1,
+          "xp": 1
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 4,
+          "xp": 15
+        },
+        {
+          "date": "2026-12-06",
+          "count": 3,
+          "xp": 10
+        },
+        {
+          "date": "2026-12-07",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-08",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-09",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-11",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-12",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-13",
+          "count": 3,
+          "xp": 10
+        },
+        {
+          "date": "2026-12-14",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-15",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-17",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-19",
+          "count": 2,
+          "xp": 6
+        },
+        {
+          "date": "2026-12-20",
+          "count": 2,
+          "xp": 6
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-22",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-26",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-28",
+          "count": 0,
+          "xp": 0
+        }
+      ],
+      "milestones": [
+        "First Solve",
+        "25+ Synced Solves",
+        "50+ Synced Solves",
+        "3-Day Streak",
+        "Contest Fighter",
+        "10+ Contests",
+        "1400+ CF Crusher",
+        "LC Hard Slayer"
+      ],
+      "recentSubmissions": [
+        {
+          "problemKey": "leetcode:count-good-arrays",
+          "platform": "leetcode",
+          "problemId": "count-good-arrays",
+          "title": "Count Good Arrays",
+          "url": "https://leetcode.com/problems/count-good-arrays/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1797739472000,
+          "istDate": "2026-12-20",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": [
+            "Aarav Mehta"
+          ]
+        },
+        {
+          "problemKey": "leetcode:sum-of-subarray-extremum-ratios-iii",
+          "platform": "leetcode",
+          "problemId": "sum-of-subarray-extremum-ratios-iii",
+          "title": "Sum of Subarray Extremum Ratios III",
+          "url": "https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1797739423000,
+          "istDate": "2026-12-20",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": [
+            "Aarav Mehta"
+          ]
+        },
+        {
+          "problemKey": "leetcode:maximum-score-with-switching-and-decay-penalties-i",
+          "platform": "leetcode",
+          "problemId": "maximum-score-with-switching-and-decay-penalties-i",
+          "title": "Maximum Score With Switching and Decay Penalties I",
+          "url": "https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1797696322000,
+          "istDate": "2026-12-19",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:count-subarrays-with-exactly-two-equal-endpoints",
+          "platform": "leetcode",
+          "problemId": "count-subarrays-with-exactly-two-equal-endpoints",
+          "title": "Count Subarrays With Exactly Two Equal Endpoints",
+          "url": "https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1797696284000,
+          "istDate": "2026-12-19",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:smallest-balanced-split-queries",
+          "platform": "leetcode",
+          "problemId": "smallest-balanced-split-queries",
+          "title": "Smallest Balanced Split Queries",
+          "url": "https://leetcode.com/problems/smallest-balanced-split-queries/",
+          "rating": null,
+          "difficulty": "Hard",
+          "timestamp": 1797134978000,
+          "istDate": "2026-12-13",
+          "baseXp": 6,
+          "effectiveXp": 6,
+          "bonusXp": 0,
+          "xpEarned": 6,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:longest-subsequence-with-prime-differences-ii",
+          "platform": "leetcode",
+          "problemId": "longest-subsequence-with-prime-differences-ii",
+          "title": "Longest Subsequence With Prime Differences II",
+          "url": "https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1797134812000,
+          "istDate": "2026-12-13",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:longest-subsequence-with-prime-differences-i",
+          "platform": "leetcode",
+          "problemId": "longest-subsequence-with-prime-differences-i",
+          "title": "Longest Subsequence With Prime Differences I",
+          "url": "https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/",
+          "rating": null,
+          "difficulty": "Easy",
+          "timestamp": 1797134716000,
+          "istDate": "2026-12-13",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:k-step-array-simulation",
+          "platform": "leetcode",
+          "problemId": "k-step-array-simulation",
+          "title": "K-Step Array Simulation",
+          "url": "https://leetcode.com/problems/k-step-array-simulation/",
+          "rating": null,
+          "difficulty": "Easy",
+          "timestamp": 1796572804000,
+          "istDate": "2026-12-06",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:sort-array-using-prefix-reversals-ii",
+          "platform": "leetcode",
+          "problemId": "sort-array-using-prefix-reversals-ii",
+          "title": "Sort Array Using Prefix Reversals II",
+          "url": "https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/",
+          "rating": null,
+          "difficulty": "Hard",
+          "timestamp": 1796529965000,
+          "istDate": "2026-12-06",
+          "baseXp": 6,
+          "effectiveXp": 6,
+          "bonusXp": 0,
+          "xpEarned": 6,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:minimum-operations-to-make-array-palindromic",
+          "platform": "leetcode",
+          "problemId": "minimum-operations-to-make-array-palindromic",
+          "title": "Minimum Operations to Make Array Palindromic",
+          "url": "https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1796529862000,
+          "istDate": "2026-12-06",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:longest-mirror-subsequence",
+          "platform": "leetcode",
+          "problemId": "longest-mirror-subsequence",
+          "title": "Longest Mirror Subsequence",
+          "url": "https://leetcode.com/problems/longest-mirror-subsequence/",
+          "rating": null,
+          "difficulty": "Hard",
+          "timestamp": 1796486730000,
+          "istDate": "2026-12-05",
+          "baseXp": 6,
+          "effectiveXp": 6,
+          "bonusXp": 0,
+          "xpEarned": 6,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:valid-prefix-sum-rearrangement",
+          "platform": "leetcode",
+          "problemId": "valid-prefix-sum-rearrangement",
+          "title": "Valid Prefix Sum Rearrangement",
+          "url": "https://leetcode.com/problems/valid-prefix-sum-rearrangement/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1796486668000,
+          "istDate": "2026-12-05",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:decrypt-the-message",
+          "platform": "leetcode",
+          "problemId": "decrypt-the-message",
+          "title": "Decrypt the Message",
+          "url": "https://leetcode.com/problems/decrypt-the-message/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1796486600000,
+          "istDate": "2026-12-05",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "leetcode:time-needed-to-receive-candy",
+          "platform": "leetcode",
+          "problemId": "time-needed-to-receive-candy",
+          "title": "Time Needed to Receive Candy",
+          "url": "https://leetcode.com/problems/time-needed-to-receive-candy/",
+          "rating": null,
+          "difficulty": "Medium",
+          "timestamp": 1796486565000,
+          "istDate": "2026-12-05",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:106840F",
+          "platform": "codeforces",
+          "problemId": "106840F",
+          "title": "Faulty Machine",
+          "url": "https://codeforces.com/gym/106840/problem/F",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1795714052000,
+          "istDate": "2026-11-26",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        }
+      ]
+    },
+    {
+      "id": "sachin-maurya",
+      "name": "Sachin Maurya",
+      "year": 1,
+      "cfHandle": "Borachii",
+      "lcUsername": null,
+      "cfRating": 1226,
+      "cfMaxRating": 1360,
+      "cfRank": "pupil",
+      "lcTotalSolved": null,
+      "lcEasySolved": null,
+      "lcMediumSolved": null,
+      "lcHardSolved": null,
+      "xp": {
+        "today": 0,
+        "week": 0,
+        "prevWeek": 38,
+        "month": 179.5,
+        "allTime": 344.5,
+        "cfToday": 0,
+        "cfWeek": 0,
+        "cfMonth": 179.5,
+        "cfAllTime": 344.5,
+        "lcToday": 0,
+        "lcWeek": 0,
+        "lcMonth": 0,
+        "lcAllTime": 0,
+        "bonusToday": 0,
+        "rawBonusToday": 0,
+        "bonusCappedToday": false,
+        "diminishingReducedToday": false
+      },
+      "solved": {
+        "today": 0,
+        "week": 0,
+        "prevWeek": 14,
+        "month": 49,
+        "allTime": 74,
+        "cfToday": 0,
+        "cfWeek": 0,
+        "cfMonth": 49,
+        "cfAllTime": 74,
+        "lcToday": 0,
+        "lcWeek": 0,
+        "lcMonth": 0,
+        "lcAllTime": 0
+      },
+      "difficultyBreakdown": {
+        "cf": {
+          "le1000": 43,
+          "r1100_1300": 13,
+          "r1400_1500": 6,
+          "r1600_1800": 11,
+          "r1900Plus": 1
+        },
+        "lc": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        }
+      },
+      "personalBestWeeklyXp": 75.5,
+      "isNewPersonalBest": false,
+      "activeDaysThisWeek": 0,
+      "contestsParticipated": 26,
+      "streak": {
+        "current": 1,
+        "longest": 15,
+        "activeToday": false
+      },
+      "activityCalendar": [
+        {
+          "date": "2026-10-06",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-07",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-08",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-09",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-10",
+          "count": 0,
+          "xp": 5
+        },
+        {
+          "date": "2026-10-11",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-12",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-13",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-14",
+          "count": 0,
+          "xp": 5
+        },
+        {
+          "date": "2026-10-15",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-16",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-17",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-19",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-20",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-21",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-22",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-23",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-24",
+          "count": 0,
+          "xp": 5
+        },
+        {
+          "date": "2026-10-25",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-26",
+          "count": 0,
+          "xp": 5
+        },
+        {
+          "date": "2026-10-27",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-28",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-29",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-30",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-10-31",
+          "count": 0,
+          "xp": 5
+        },
+        {
+          "date": "2026-11-01",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-02",
+          "count": 2,
+          "xp": 2
+        },
+        {
+          "date": "2026-11-03",
+          "count": 2,
+          "xp": 2
+        },
+        {
+          "date": "2026-11-04",
+          "count": 1,
+          "xp": 1
+        },
+        {
+          "date": "2026-11-05",
+          "count": 2,
+          "xp": 2
+        },
+        {
+          "date": "2026-11-06",
+          "count": 4,
+          "xp": 13
+        },
+        {
+          "date": "2026-11-07",
+          "count": 1,
+          "xp": 3
+        },
+        {
+          "date": "2026-11-08",
+          "count": 1,
+          "xp": 1
+        },
+        {
+          "date": "2026-11-09",
+          "count": 1,
+          "xp": 8
+        },
+        {
+          "date": "2026-11-10",
+          "count": 1,
+          "xp": 12
+        },
+        {
+          "date": "2026-11-11",
+          "count": 2,
+          "xp": 8
+        },
+        {
+          "date": "2026-11-12",
+          "count": 5,
+          "xp": 10
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-17",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 1,
+          "xp": 1
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-22",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-23",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 2,
+          "xp": 2
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 1,
+          "xp": 1
+        },
+        {
+          "date": "2026-12-04",
+          "count": 2,
+          "xp": 11
+        },
+        {
+          "date": "2026-12-05",
+          "count": 3,
+          "xp": 15
+        },
+        {
+          "date": "2026-12-06",
+          "count": 7,
+          "xp": 24
+        },
+        {
+          "date": "2026-12-07",
+          "count": 2,
+          "xp": 11
+        },
+        {
+          "date": "2026-12-08",
+          "count": 3,
+          "xp": 19
+        },
+        {
+          "date": "2026-12-09",
+          "count": 1,
+          "xp": 3
+        },
+        {
+          "date": "2026-12-10",
+          "count": 1,
+          "xp": 3
+        },
+        {
+          "date": "2026-12-11",
+          "count": 4,
+          "xp": 9
+        },
+        {
+          "date": "2026-12-12",
+          "count": 3,
+          "xp": 17.5
+        },
+        {
+          "date": "2026-12-13",
+          "count": 2,
+          "xp": 13
+        },
+        {
+          "date": "2026-12-14",
+          "count": 1,
+          "xp": 5
+        },
+        {
+          "date": "2026-12-15",
+          "count": 1,
+          "xp": 1.5
+        },
+        {
+          "date": "2026-12-16",
+          "count": 2,
+          "xp": 4.5
+        },
+        {
+          "date": "2026-12-17",
+          "count": 1,
+          "xp": 3
+        },
+        {
+          "date": "2026-12-18",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-19",
+          "count": 1,
+          "xp": 1
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1,
+          "xp": 3
+        },
+        {
+          "date": "2026-12-22",
+          "count": 3,
+          "xp": 8
+        },
+        {
+          "date": "2026-12-23",
+          "count": 1,
+          "xp": 3
+        },
+        {
+          "date": "2026-12-24",
+          "count": 2,
+          "xp": 2
+        },
+        {
+          "date": "2026-12-25",
+          "count": 3,
+          "xp": 17
+        },
+        {
+          "date": "2026-12-26",
+          "count": 0,
+          "xp": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 4,
+          "xp": 5
+        },
+        {
+          "date": "2026-12-28",
+          "count": 0,
+          "xp": 0
+        }
+      ],
+      "milestones": [
+        "First Solve",
+        "25+ Synced Solves",
+        "50+ Synced Solves",
+        "3-Day Streak",
+        "7-Day Iron Streak",
+        "14-Day Unstoppable",
+        "Contest Fighter",
+        "10+ Contests",
+        "1400+ CF Crusher"
+      ],
+      "recentSubmissions": [
+        {
+          "problemKey": "codeforces:959A",
+          "platform": "codeforces",
+          "problemId": "959A",
+          "title": "Mahmoud and Ehab and the even-odd game",
+          "url": "https://codeforces.com/problemset/problem/959/A",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1798384284000,
+          "istDate": "2026-12-27",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:1858A",
+          "platform": "codeforces",
+          "problemId": "1858A",
+          "title": "Buttons",
+          "url": "https://codeforces.com/problemset/problem/1858/A",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1798383798000,
+          "istDate": "2026-12-27",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2300A",
+          "platform": "codeforces",
+          "problemId": "2300A",
+          "title": "Blue Candies Only",
+          "url": "https://codeforces.com/problemset/problem/2300/A",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1798382634000,
+          "istDate": "2026-12-27",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0.5,
+          "xpEarned": 1.5,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": true,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2300B",
+          "platform": "codeforces",
+          "problemId": "2300B",
+          "title": "Fish Love Bottle",
+          "url": "https://codeforces.com/problemset/problem/2300/B",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1798382112000,
+          "istDate": "2026-12-27",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0.5,
+          "xpEarned": 1.5,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": true,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:1985G",
+          "platform": "codeforces",
+          "problemId": "1985G",
+          "title": "D-Function",
+          "url": "https://codeforces.com/problemset/problem/1985/G",
+          "rating": 1600,
+          "difficulty": "1600",
+          "timestamp": 1798212787000,
+          "istDate": "2026-12-25",
+          "baseXp": 8,
+          "effectiveXp": 8,
+          "bonusXp": 0,
+          "xpEarned": 8,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:1779C",
+          "platform": "codeforces",
+          "problemId": "1779C",
+          "title": "Least Prefix Sum",
+          "url": "https://codeforces.com/problemset/problem/1779/C",
+          "rating": 1600,
+          "difficulty": "1600",
+          "timestamp": 1798205875000,
+          "istDate": "2026-12-25",
+          "baseXp": 8,
+          "effectiveXp": 8,
+          "bonusXp": 0,
+          "xpEarned": 8,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:1915C",
+          "platform": "codeforces",
+          "problemId": "1915C",
+          "title": "Can I Square?",
+          "url": "https://codeforces.com/problemset/problem/1915/C",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1798173874000,
+          "istDate": "2026-12-25",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:1230B",
+          "platform": "codeforces",
+          "problemId": "1230B",
+          "title": "Ania and Minimizing",
+          "url": "https://codeforces.com/problemset/problem/1230/B",
+          "rating": 1000,
+          "difficulty": "1000",
+          "timestamp": 1798117382000,
+          "istDate": "2026-12-24",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:1230A",
+          "platform": "codeforces",
+          "problemId": "1230A",
+          "title": "Dawid and Bags of Candies",
+          "url": "https://codeforces.com/problemset/problem/1230/A",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1798115242000,
+          "istDate": "2026-12-24",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:27B",
+          "platform": "codeforces",
+          "problemId": "27B",
+          "title": "Tournament",
+          "url": "https://codeforces.com/problemset/problem/27/B",
+          "rating": 1300,
+          "difficulty": "1300",
+          "timestamp": 1798045481000,
+          "istDate": "2026-12-23",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2304B",
+          "platform": "codeforces",
+          "problemId": "2304B",
+          "title": "The Last Piece",
+          "url": "https://codeforces.com/problemset/problem/2304/B",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1797952585000,
+          "istDate": "2026-12-22",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2304C",
+          "platform": "codeforces",
+          "problemId": "2304C",
+          "title": "Minimum Difference",
+          "url": "https://codeforces.com/problemset/problem/2304/C",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1797951566000,
+          "istDate": "2026-12-22",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2304A",
+          "platform": "codeforces",
+          "problemId": "2304A",
+          "title": "Tired Knights",
+          "url": "https://codeforces.com/problemset/problem/2304/A",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1797950605000,
+          "istDate": "2026-12-22",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:459B",
+          "platform": "codeforces",
+          "problemId": "459B",
+          "title": "Pashmak and Flowers",
+          "url": "https://codeforces.com/problemset/problem/459/B",
+          "rating": 1300,
+          "difficulty": "1300",
+          "timestamp": 1797867868000,
+          "istDate": "2026-12-21",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2264A",
+          "platform": "codeforces",
+          "problemId": "2264A",
+          "title": "Rumb Needs a Hand",
+          "url": "https://codeforces.com/problemset/problem/2264/A",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1797698635000,
+          "istDate": "2026-12-19",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        }
+      ]
+    }
+  ]
+}

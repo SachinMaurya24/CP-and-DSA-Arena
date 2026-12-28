@@ -1,0 +1,45 @@
+[
+  {
+    "date": "2026-12-28",
+    "activeMembers": 1,
+    "totalMembers": 4,
+    "totalGroupXp": 4,
+    "weeklyParticipationPct": 25,
+    "top5": [
+      {
+        "id": "aarav-mehta",
+        "name": "Aarav Mehta",
+        "xpToday": 4,
+        "xpWeek": 4,
+        "solvedToday": 2
+      },
+      {
+        "id": "diya-kulkarni",
+        "name": "Diya Kulkarni",
+        "xpToday": 0,
+        "xpWeek": 0,
+        "solvedToday": 0
+      },
+      {
+        "id": "kabir-verma",
+        "name": "Kabir Verma",
+        "xpToday": 0,
+        "xpWeek": 0,
+        "solvedToday": 0
+      },
+      {
+        "id": "sachin-maurya",
+        "name": "Sachin Maurya",
+        "xpToday": 0,
+        "xpWeek": 0,
+        "solvedToday": 0
+      }
+    ],
+    "memberWeeklyXp": {
+      "aarav-mehta": 4,
+      "diya-kulkarni": 0,
+      "kabir-verma": 0,
+      "sachin-maurya": 0
+    }
+  }
+]
