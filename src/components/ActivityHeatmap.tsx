@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { formatIstDisplayDate } from "@/lib/ist";
 import type { ActivityDay } from "@/lib/types";
 
@@ -18,8 +18,9 @@ function getLevelClass(count: number): string {
 
 export function ActivityHeatmap({ calendar }: ActivityHeatmapProps) {
   const [hovered, setHovered] = useState<ActivityDay | null>(null);
+  const scrollRef = useRef<HTMLDivElement | null>(null);
 
-  // Organize chronological 84 days into 12 columns of 7 days (rows)
+  // Organize chronological all-time days into columns of 7 days (rows)
   const weeks = useMemo(() => {
     const cols: ActivityDay[][] = [];
     for (let i = 0; i < calendar.length; i += 7) {
@@ -28,8 +29,18 @@ export function ActivityHeatmap({ calendar }: ActivityHeatmapProps) {
     return cols;
   }, [calendar]);
 
+  useEffect(() => {
+    if (scrollRef.current) {
+      scrollRef.current.scrollLeft = scrollRef.current.scrollWidth;
+    }
+  }, [calendar.length]);
+
   const totalSolves = useMemo(
     () => calendar.reduce((sum, day) => sum + day.count, 0),
+    [calendar]
+  );
+  const totalXp = useMemo(
+    () => Math.round(calendar.reduce((sum, day) => sum + day.xp, 0) * 10) / 10,
     [calendar]
   );
   const activeDaysCount = useMemo(
@@ -42,10 +53,11 @@ export function ActivityHeatmap({ calendar }: ActivityHeatmapProps) {
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <div>
           <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-700">
-            12-Week Activity Heatmap (IST)
+            All-Time Activity Heatmap (IST)
           </h4>
           <p className="mt-0.5 font-mono text-[11px] text-slate-500 tabular-nums">
-            {totalSolves} solve{totalSolves === 1 ? "" : "s"} across {activeDaysCount}/84 active days
+            {totalSolves} solve{totalSolves === 1 ? "" : "s"} · {totalXp} XP across{" "}
+            {activeDaysCount}/{calendar.length} active days
           </p>
         </div>
 
@@ -62,7 +74,7 @@ export function ActivityHeatmap({ calendar }: ActivityHeatmapProps) {
         </div>
       </div>
 
-      <div className="overflow-x-auto pb-1">
+      <div ref={scrollRef} className="overflow-x-auto pb-1">
         <div className="inline-flex gap-1.5">
           {weeks.map((week, wIdx) => (
             <div key={wIdx} className="flex flex-col gap-1.5">

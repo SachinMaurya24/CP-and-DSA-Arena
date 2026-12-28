@@ -1,5 +1,6 @@
 import {
   addIstDays,
+  diffIstDays,
   getIstMonthPrefix,
   getIstWeekStart,
   getLastNDaysIst,
@@ -23,7 +24,7 @@ const DAILY_BONUS_CAP = 15;
 const EASY_FULL_XP_LIMIT = 5;
 const CONTEST_PARTICIPATION_BONUS = 5;
 const UPSOLVE_WINDOW_SECONDS = 48 * 3600;
-const HEATMAP_DAYS = 84; // 12 weeks
+const MIN_HEATMAP_DAYS = 84; // Minimum 12-week window for new members; extends back for all-time data
 
 function round1(value: number): number {
   return Math.round(value * 10) / 10;
@@ -98,8 +99,7 @@ export function computeLeaderboardAndSnapshot(input: ComputeLeaderboardInput): {
   const prevWeekStart = addIstDays(weekStart, -7);
   const prevWeekEnd = addIstDays(weekStart, -1);
   const monthPrefix = getIstMonthPrefix(todayIst);
-  const heatmapDates = getLastNDaysIst(todayIst, HEATMAP_DAYS);
-  const heatmapDateSet = new Set(heatmapDates);
+  const minHeatmapStart = addIstDays(todayIst, -(MIN_HEATMAP_DAYS - 1));
 
   const beginnerPotdKey = `${potd.beginner.platform}:${potd.beginner.problemId}`;
   const challengePotdKey = `${potd.challenge.platform}:${potd.challenge.problemId}`;
@@ -367,13 +367,11 @@ export function computeLeaderboardAndSnapshot(input: ComputeLeaderboardInput): {
           if (isThisMonth) lcMonth = round1(lcMonth + xpEarned);
         }
 
-        if (heatmapDateSet.has(date)) {
-          const prevDay = heatmapCounts.get(date) ?? { count: 0, xp: 0 };
-          heatmapCounts.set(date, {
-            count: prevDay.count + 1,
-            xp: round1(prevDay.xp + xpEarned),
-          });
-        }
+        const prevDay = heatmapCounts.get(date) ?? { count: 0, xp: 0 };
+        heatmapCounts.set(date, {
+          count: prevDay.count + 1,
+          xp: round1(prevDay.xp + xpEarned),
+        });
 
         scoredSubmissions.push({
           problemKey,
@@ -422,13 +420,11 @@ export function computeLeaderboardAndSnapshot(input: ComputeLeaderboardInput): {
           xpMonth = round1(xpMonth + appliedContestBonus);
           cfMonth = round1(cfMonth + appliedContestBonus);
         }
-        if (heatmapDateSet.has(date)) {
-          const prevDay = heatmapCounts.get(date) ?? { count: 0, xp: 0 };
-          heatmapCounts.set(date, {
-            count: prevDay.count,
-            xp: round1(prevDay.xp + appliedContestBonus),
-          });
-        }
+        const prevDay = heatmapCounts.get(date) ?? { count: 0, xp: 0 };
+        heatmapCounts.set(date, {
+          count: prevDay.count,
+          xp: round1(prevDay.xp + appliedContestBonus),
+        });
       }
     }
 
@@ -477,8 +473,14 @@ export function computeLeaderboardAndSnapshot(input: ComputeLeaderboardInput): {
     const personalBestWeeklyXp = round1(Math.max(snapshotBest, computedHistoryBest, xpWeek));
     const isNewPersonalBest = xpWeek > 0 && xpWeek >= personalBestWeeklyXp && xpWeek > priorBest;
 
-    // 84-day (12-week) activity heatmap calendar
-    const activityCalendar = heatmapDates.map((d) => {
+    // All-time activity heatmap calendar (minimum 12-week window for new members)
+    const earliestDate = allDates.find((d) => d <= todayIst);
+    const heatmapStart =
+      earliestDate && earliestDate < minHeatmapStart
+        ? getIstWeekStart(earliestDate)
+        : minHeatmapStart;
+    const heatmapDayCount = Math.max(MIN_HEATMAP_DAYS, diffIstDays(heatmapStart, todayIst) + 1);
+    const activityCalendar = getLastNDaysIst(todayIst, heatmapDayCount).map((d) => {
       const entry = heatmapCounts.get(d);
       return {
         date: d,

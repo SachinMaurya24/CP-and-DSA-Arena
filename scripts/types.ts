@@ -266,7 +266,7 @@ export const ComputedMemberSchema = z.object({
     longest: z.number().int().nonnegative(),
     activeToday: z.boolean(),
   }),
-  activityCalendar: z.array(ActivityDaySchema).length(84),
+  activityCalendar: z.array(ActivityDaySchema).min(1),
   milestones: z.array(z.string()),
   recentSubmissions: z.array(RecentSubmissionSchema),
 });

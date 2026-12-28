@@ -392,7 +392,7 @@ export function MemberModal({ member, onClose, onLeaderboardUpdated }: MemberMod
             </div>
           </div>
 
-          {/* 12-week activity heatmap */}
+          {/* All-time activity heatmap */}
           <ActivityHeatmap calendar={member.activityCalendar} />
 
           {/* Difficulty / Rating Breakdown */}
