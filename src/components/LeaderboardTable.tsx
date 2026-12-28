@@ -107,9 +107,14 @@ export function LeaderboardTable({ members, onSelectMember }: LeaderboardTablePr
 
   const ranked = useMemo(() => {
     const q = query.trim().toLowerCase();
+    const previousRanks = new Map(
+      [...members]
+        .sort((a, b) => b.xp.prevWeek - a.xp.prevWeek || b.solved.prevWeek - a.solved.prevWeek || a.name.localeCompare(b.name))
+        .map((member, index) => [member.id, index + 1])
+    );
     const mapped = members.map((member) => {
       const { xp, solved } = getMetric(member, platform, time);
-      return { member, xp, solved };
+      return { member, xp, solved, previousRank: previousRanks.get(member.id) ?? members.length };
     });
 
     mapped.sort((a, b) => {
@@ -264,7 +269,7 @@ export function LeaderboardTable({ members, onSelectMember }: LeaderboardTablePr
                   </td>
                 </tr>
               ) : (
-                ranked.map(({ member, rank, xp, solved }) => (
+                ranked.map(({ member, rank, xp, solved, previousRank }) => (
                   <tr
                     key={member.id}
                     onClick={() => onSelectMember(member.id)}
@@ -297,6 +302,11 @@ export function LeaderboardTable({ members, onSelectMember }: LeaderboardTablePr
                             <span className="font-display font-semibold text-slate-900 group-hover:text-signal">
                               {member.name}
                             </span>
+                            {!query.trim() && time === "week" && platform === "overall" && previousRank - rank !== 0 && (
+                              <span className={`rounded-full px-1.5 py-0.5 font-mono text-[9px] font-semibold ${previousRank > rank ? "bg-emerald-50 text-emerald-700" : "bg-rose-50 text-rose-700"}`} title={`Moved ${Math.abs(previousRank - rank)} place${Math.abs(previousRank - rank) === 1 ? "" : "s"} compared with last week`}>
+                                {previousRank > rank ? "▲" : "▼"} {Math.abs(previousRank - rank)}
+                              </span>
+                            )}
                             <span className="rounded bg-surface-2 px-1.5 py-0.5 font-mono text-[10px] text-slate-600">
                               Y{member.year}
                             </span>
@@ -421,7 +431,7 @@ export function LeaderboardTable({ members, onSelectMember }: LeaderboardTablePr
               No members match &ldquo;{query}&rdquo;.
             </p>
           ) : (
-            ranked.map(({ member, rank, xp, solved }) => (
+            ranked.map(({ member, rank, xp, solved, previousRank }) => (
               <button
                 key={member.id}
                 type="button"
@@ -438,6 +448,7 @@ export function LeaderboardTable({ members, onSelectMember }: LeaderboardTablePr
                       {rank}
                     </span>
                     <div className="min-w-0">
+                      {!query.trim() && time === "week" && platform === "overall" && previousRank !== rank && <span className={`mb-1 inline-flex rounded-full px-1.5 py-0.5 font-mono text-[9px] font-semibold ${previousRank > rank ? "bg-emerald-50 text-emerald-700" : "bg-rose-50 text-rose-700"}`}>{previousRank > rank ? "▲" : "▼"} {Math.abs(previousRank - rank)} since last week</span>}
                       <div className="truncate font-display text-sm font-semibold text-slate-900">
                         {member.name}
                       </div>

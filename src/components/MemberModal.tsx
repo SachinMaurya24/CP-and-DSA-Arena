@@ -133,6 +133,15 @@ export function MemberModal({ member, onClose, onLeaderboardUpdated }: MemberMod
     { label: "Hard", count: member.lcHardSolved ?? member.difficultyBreakdown.lc.hard, color: "bg-rose-700", text: "text-rose-700" },
   ];
   const lcTotalBar = lcBuckets.reduce((s, b) => s + b.count, 0);
+  const archetype = member.streak.current >= 7
+    ? { title: "The Streak Guardian", detail: "Shows up day after day. The compiler fears consistency.", mark: "🔥" }
+    : member.difficultyBreakdown.lc.hard + member.difficultyBreakdown.cf.r1900Plus >= 10
+    ? { title: "The Boss-Fight Hunter", detail: "Hard problems are where the fun starts.", mark: "⚔️" }
+    : member.activeDaysThisWeek >= 5
+    ? { title: "The Daily Caster", detail: "A little practice, nearly every day. Smooth combo.", mark: "✨" }
+    : member.solved.allTime >= 100
+    ? { title: "The Problem Collector", detail: "100+ clears in the inventory. Keep stacking.", mark: "📚" }
+    : { title: "The Curious Debugger", detail: "Every solve adds another tool to the kit.", mark: "🧩" };
 
   return (
     <div
@@ -390,6 +399,11 @@ export function MemberModal({ member, onClose, onLeaderboardUpdated }: MemberMod
                 All-time XP: {member.xp.allTime}
               </div>
             </div>
+          </div>
+
+          <div className="flex items-center gap-3 rounded-xl border border-violet-200 bg-gradient-to-r from-violet-50 to-indigo-50 p-3.5">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-violet-200 bg-white text-xl shadow-sm" aria-hidden="true">{archetype.mark}</span>
+            <div className="min-w-0"><p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-violet-700">Coder class unlocked</p><p className="font-display text-sm font-semibold text-slate-900">{archetype.title}</p><p className="text-xs text-slate-600">{archetype.detail}</p></div>
           </div>
 
           {/* All-time activity heatmap */}
