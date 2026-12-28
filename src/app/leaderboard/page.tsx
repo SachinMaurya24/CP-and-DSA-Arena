@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { loadLiveLeaderboard } from "@/lib/backend/syncEngine";
-import { LeaderboardTable } from "@/components/LeaderboardTable";
+import { LeaderboardClient } from "@/components/LeaderboardClient";
 import { SectionHeader } from "@/components/SectionHeader";
 
 export const dynamic = "force-dynamic";
@@ -16,7 +16,7 @@ export default async function LeaderboardPage() {
         <div><p className="text-xs font-semibold uppercase tracking-[.15em] text-slate-500">Rankings</p><h1 className="mt-2 font-display text-3xl font-semibold tracking-tight">Leaderboard</h1><p className="mt-2 text-sm text-slate-600">Compare progress across platforms and time periods.</p></div>
         <span className="text-xs text-slate-500">{leaderboard.summary.totalMembers} members · {leaderboard.istDate} IST</span>
       </div>
-      <LeaderboardTable members={leaderboard.members} onSelectMember={() => {}} />
+      <LeaderboardClient initialMembers={leaderboard.members} />
     </main>
   </div>;
 }
