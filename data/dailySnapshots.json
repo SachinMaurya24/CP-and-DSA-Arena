@@ -1,21 +1,21 @@
 [
   {
     "date": "2026-12-28",
-    "activeMembers": 0,
+    "activeMembers": 1,
     "totalMembers": 1,
-    "totalGroupXp": 0,
-    "weeklyParticipationPct": 0,
+    "totalGroupXp": 1,
+    "weeklyParticipationPct": 100,
     "top5": [
       {
         "id": "sachin-maurya",
         "name": "Sachin Maurya",
-        "xpToday": 0,
-        "xpWeek": 0,
-        "solvedToday": 0
+        "xpToday": 1,
+        "xpWeek": 1,
+        "solvedToday": 1
       }
     ],
     "memberWeeklyXp": {
-      "sachin-maurya": 0
+      "sachin-maurya": 1
     }
   }
 ]

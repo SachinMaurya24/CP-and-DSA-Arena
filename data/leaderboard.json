@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T13:58:49.595Z",
+  "generatedAt": "2026-12-28T14:21:31.898Z",
   "istDate": "2026-12-28",
   "weekStart": "2026-12-28",
   "syncStatus": {
-    "lastSuccessfulSync": "2026-12-28T13:58:49.595Z",
+    "lastSuccessfulSync": "2026-12-28T14:21:31.898Z",
     "status": "ok",
     "cfApiOk": true,
     "lcApiOk": true,
@@ -34,32 +34,46 @@
   },
   "summary": {
     "totalMembers": 1,
-    "activeTodayCount": 0,
-    "activeTodayNames": [],
-    "activeThisWeekCount": 0,
-    "weeklyParticipationPct": 0,
-    "totalSolvedAllTime": 74,
-    "totalXpToday": 0,
-    "totalXpWeek": 0
+    "activeTodayCount": 1,
+    "activeTodayNames": [
+      "Sachin Maurya"
+    ],
+    "activeThisWeekCount": 1,
+    "weeklyParticipationPct": 100,
+    "totalSolvedAllTime": 441,
+    "totalXpToday": 1,
+    "totalXpWeek": 1
   },
   "awards": {
-    "weeklyMvp": null,
+    "weeklyMvp": {
+      "id": "sachin-maurya",
+      "name": "Sachin Maurya",
+      "value": 1,
+      "label": "1 XP",
+      "subtitle": "1 solved this week"
+    },
     "biggestClimber": null,
     "ironStreak": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 1,
-      "label": "1d streak",
-      "subtitle": "Longest: 15d"
+      "value": 2,
+      "label": "2d streak",
+      "subtitle": "Longest: 47d"
     },
     "personalBest": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 75.5,
-      "label": "75.5 XP PB",
+      "value": 80,
+      "label": "80 XP PB",
       "subtitle": "All-time weekly high"
     },
-    "consistencyAward": null,
+    "consistencyAward": {
+      "id": "sachin-maurya",
+      "name": "Sachin Maurya",
+      "value": 1,
+      "label": "1/7 days",
+      "subtitle": "1 XP earned"
+    },
     "comebackAward": null
   },
   "members": [
@@ -77,15 +91,15 @@
       "lcMediumSolved": null,
       "lcHardSolved": null,
       "xp": {
-        "today": 0,
-        "week": 0,
+        "today": 1,
+        "week": 1,
         "prevWeek": 38,
-        "month": 179.5,
-        "allTime": 344.5,
-        "cfToday": 0,
-        "cfWeek": 0,
-        "cfMonth": 179.5,
-        "cfAllTime": 344.5,
+        "month": 180.5,
+        "allTime": 1147.5,
+        "cfToday": 1,
+        "cfWeek": 1,
+        "cfMonth": 180.5,
+        "cfAllTime": 1147.5,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -96,15 +110,15 @@
         "diminishingReducedToday": false
       },
       "solved": {
-        "today": 0,
-        "week": 0,
+        "today": 1,
+        "week": 1,
         "prevWeek": 14,
-        "month": 49,
-        "allTime": 74,
-        "cfToday": 0,
-        "cfWeek": 0,
-        "cfMonth": 49,
-        "cfAllTime": 74,
+        "month": 50,
+        "allTime": 441,
+        "cfToday": 1,
+        "cfWeek": 1,
+        "cfMonth": 50,
+        "cfAllTime": 441,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -112,11 +126,11 @@
       },
       "difficultyBreakdown": {
         "cf": {
-          "le1000": 43,
-          "r1100_1300": 13,
-          "r1400_1500": 6,
-          "r1600_1800": 11,
-          "r1900Plus": 1
+          "le1000": 267,
+          "r1100_1300": 107,
+          "r1400_1500": 37,
+          "r1600_1800": 25,
+          "r1900Plus": 5
         },
         "lc": {
           "easy": 0,
@@ -124,150 +138,150 @@
           "hard": 0
         }
       },
-      "personalBestWeeklyXp": 75.5,
+      "personalBestWeeklyXp": 80,
       "isNewPersonalBest": false,
-      "activeDaysThisWeek": 0,
+      "activeDaysThisWeek": 1,
       "contestsParticipated": 26,
       "streak": {
-        "current": 1,
-        "longest": 15,
-        "activeToday": false
+        "current": 2,
+        "longest": 47,
+        "activeToday": true
       },
       "activityCalendar": [
         {
           "date": "2026-10-06",
-          "count": 0,
-          "xp": 0
+          "count": 3,
+          "xp": 13
         },
         {
           "date": "2026-10-07",
-          "count": 0,
-          "xp": 0
+          "count": 3,
+          "xp": 5
         },
         {
           "date": "2026-10-08",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 3
         },
         {
           "date": "2026-10-09",
-          "count": 0,
-          "xp": 0
+          "count": 2,
+          "xp": 2
         },
         {
           "date": "2026-10-10",
-          "count": 0,
-          "xp": 5
+          "count": 4,
+          "xp": 13
         },
         {
           "date": "2026-10-11",
-          "count": 0,
-          "xp": 0
+          "count": 3,
+          "xp": 9
         },
         {
           "date": "2026-10-12",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 3
         },
         {
           "date": "2026-10-13",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 3
         },
         {
           "date": "2026-10-14",
-          "count": 0,
-          "xp": 5
+          "count": 3,
+          "xp": 10
         },
         {
           "date": "2026-10-15",
-          "count": 0,
-          "xp": 0
+          "count": 2,
+          "xp": 2
         },
         {
           "date": "2026-10-16",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 5
         },
         {
           "date": "2026-10-17",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 1
         },
         {
           "date": "2026-10-18",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 1
         },
         {
           "date": "2026-10-19",
-          "count": 0,
-          "xp": 0
+          "count": 2,
+          "xp": 6
         },
         {
           "date": "2026-10-20",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 5
         },
         {
           "date": "2026-10-21",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 8
         },
         {
           "date": "2026-10-22",
-          "count": 0,
-          "xp": 0
+          "count": 2,
+          "xp": 13
         },
         {
           "date": "2026-10-23",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 3
         },
         {
           "date": "2026-10-24",
-          "count": 0,
-          "xp": 5
+          "count": 4,
+          "xp": 11
         },
         {
           "date": "2026-10-25",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 3
         },
         {
           "date": "2026-10-26",
-          "count": 0,
-          "xp": 5
+          "count": 2,
+          "xp": 9
         },
         {
           "date": "2026-10-27",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 8
         },
         {
           "date": "2026-10-28",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 3
         },
         {
           "date": "2026-10-29",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 1
         },
         {
           "date": "2026-10-30",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 1
         },
         {
           "date": "2026-10-31",
-          "count": 0,
-          "xp": 5
+          "count": 6,
+          "xp": 13
         },
         {
           "date": "2026-11-01",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 1
         },
         {
           "date": "2026-11-02",
@@ -551,8 +565,8 @@
         },
         {
           "date": "2026-12-28",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 1
         }
       ],
       "milestones": [
@@ -567,6 +581,25 @@
         "1400+ CF Crusher"
       ],
       "recentSubmissions": [
+        {
+          "problemKey": "codeforces:1900A",
+          "platform": "codeforces",
+          "problemId": "1900A",
+          "title": "Cover in Water",
+          "url": "https://codeforces.com/problemset/problem/1900/A",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1798467060000,
+          "istDate": "2026-12-28",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
         {
           "problemKey": "codeforces:959A",
           "platform": "codeforces",
@@ -828,25 +861,6 @@
           "effectiveXp": 3,
           "bonusXp": 0,
           "xpEarned": 3,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:2264A",
-          "platform": "codeforces",
-          "problemId": "2264A",
-          "title": "Rumb Needs a Hand",
-          "url": "https://codeforces.com/problemset/problem/2264/A",
-          "rating": 800,
-          "difficulty": "800",
-          "timestamp": 1797698635000,
-          "istDate": "2026-12-19",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
           "isDiminished": false,
           "isPotd": false,
           "isUpsolve": false,

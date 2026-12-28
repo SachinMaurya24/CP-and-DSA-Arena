@@ -25,6 +25,8 @@ query getUserProfile($username: String!) {
       }
     }
   }
+  # LeetCode's public GraphQL API caps recentAcSubmissionList at 20 items server-side;
+  # older solves cannot be backfilled unauthenticated, but every synced solve is retained permanently.
   recentAcSubmissionList(username: $username, limit: 20) {
     id
     title

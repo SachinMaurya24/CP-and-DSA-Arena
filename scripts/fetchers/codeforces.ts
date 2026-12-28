@@ -10,7 +10,7 @@ import type {
 const CF_API_BASE = "https://codeforces.com/api";
 const RATE_LIMIT_MS = 600;
 const RETRY_DELAY_MS = 2000;
-const SUBMISSIONS_FETCH_COUNT = 100;
+const SUBMISSIONS_PAGE_SIZE = 1000;
 
 function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -167,13 +167,21 @@ export async function syncCodeforcesMembers(
     const handle = member.cfHandle!.trim();
     const store = submissionsStore[member.id];
 
-    // 3a. user.status (submissions)
-    await sleep(RATE_LIMIT_MS);
+    // 3a. user.status (paginate through ALL historical submissions)
     try {
-      const subs = await fetchCfJson<CfSubmission[]>(
-        `${CF_API_BASE}/user.status?handle=${encodeURIComponent(handle)}&from=1&count=${SUBMISSIONS_FETCH_COUNT}`
-      );
-      anySuccess = true;
+      let from = 1;
+      const subs: CfSubmission[] = [];
+      while (true) {
+        await sleep(RATE_LIMIT_MS);
+        const page = await fetchCfJson<CfSubmission[]>(
+          `${CF_API_BASE}/user.status?handle=${encodeURIComponent(handle)}&from=${from}&count=${SUBMISSIONS_PAGE_SIZE}`
+        );
+        anySuccess = true;
+        if (page.length === 0) break;
+        subs.push(...page);
+        if (page.length < SUBMISSIONS_PAGE_SIZE) break;
+        from += page.length;
+      }
 
       for (const sub of subs) {
         if (sub.verdict !== "OK") continue;
