@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2, RefreshCw, UserPlus } from "lucide-react";
 import type { BackendInfo } from "@/lib/backend/storage";
 import type { LeaderboardOutput } from "@/lib/types";
 import { Header } from "./Header";
+import { CommunitySideQuests } from "./CommunitySideQuests";
 import { JoinModal } from "./JoinModal";
 import { MemberModal } from "./MemberModal";
 import { PodiumCards } from "./PodiumCards";
@@ -98,6 +99,10 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
             <div><p className="text-xs text-slate-500">XP this week</p><p className="mt-1 text-2xl font-semibold tabular-nums">{data.summary.totalXpWeek}</p></div>
           </div>
         </section>
+
+        <div className="py-7">
+          <CommunitySideQuests members={data.members} totalXpWeek={data.summary.totalXpWeek} onSelectMember={setSelectedMemberId} />
+        </div>
 
         <section className="py-8">
           <div className="mb-4 flex items-end justify-between gap-4">

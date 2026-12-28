@@ -14,6 +14,7 @@ const RANK_STYLE = [
   {
     code: "01",
     label: "Weekly Leader",
+    title: "XP Overlord",
     border: "border-amber-600/25",
     accentBar: "from-amber-600 via-amber-500 to-amber-700",
     badge: "bg-amber-50 text-amber-800 border-amber-600/25",
@@ -22,6 +23,7 @@ const RANK_STYLE = [
   {
     code: "02",
     label: "Runner-Up",
+    title: "Bug Whisperer",
     border: "border-signal/25",
     accentBar: "from-signal via-sky-700 to-slate-500",
     badge: "bg-blue-50 text-signal border-signal/25",
@@ -30,6 +32,7 @@ const RANK_STYLE = [
   {
     code: "03",
     label: "Third Place",
+    title: "Algo Goblin",
     border: "border-orange-700/25",
     accentBar: "from-orange-700 to-amber-600",
     badge: "bg-orange-50 text-orange-800 border-orange-700/25",
@@ -83,7 +86,7 @@ export function PodiumCards({ members, onSelectMember }: PodiumCardsProps) {
                     )}
                   </div>
                   <p className="font-mono text-[10px] uppercase tracking-wider text-slate-500">
-                    {style.label} · Y{member.year}
+                    {style.label} · {style.title} · Y{member.year}
                   </p>
                 </div>
               </div>
