@@ -2,6 +2,7 @@ import { toIstDateString } from "../../src/lib/ist";
 import type {
   MemberInput,
   MemberSubmissionStore,
+  PotdProblem,
   ProblemCatalog,
   StoredContest,
   StoredSubmission,
@@ -308,5 +309,49 @@ export async function syncCodeforcesMembers(
     errors,
     contestEndTimes,
     newSubmissionsCount,
+  };
+}
+
+interface CfProblemsetResult {
+  problems: CfProblem[];
+}
+
+/**
+ * Fetches a random Codeforces problemset problem within [minRating, maxRating]
+ * (excluding gym problems and an optional previous problemId).
+ */
+export async function fetchRandomCfPotdProblem(
+  minRating = 800,
+  maxRating = 1000,
+  excludeProblemId?: string
+): Promise<PotdProblem> {
+  const result = await fetchCfJson<CfProblemsetResult>(
+    `${CF_API_BASE}/problemset.problems`
+  );
+
+  const candidates = result.problems.filter((p) => {
+    if (!p.contestId || p.contestId >= 100000) return false;
+    if (typeof p.rating !== "number") return false;
+    if (p.rating < minRating || p.rating > maxRating) return false;
+    const problemId = `${p.contestId}${p.index}`;
+    if (excludeProblemId && problemId === excludeProblemId) return false;
+    return true;
+  });
+
+  if (candidates.length === 0) {
+    throw new Error(
+      `No Codeforces problems found in rating range ${minRating}-${maxRating}`
+    );
+  }
+
+  const chosen = candidates[Math.floor(Math.random() * candidates.length)];
+  const problemId = `${chosen.contestId}${chosen.index}`;
+
+  return {
+    title: chosen.name,
+    platform: "codeforces",
+    problemId,
+    url: buildCfProblemUrl(chosen.contestId, chosen.index),
+    difficulty: String(chosen.rating),
   };
 }

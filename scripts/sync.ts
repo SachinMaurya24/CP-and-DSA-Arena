@@ -1,7 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { toIstDateString } from "../src/lib/ist";
-import { syncCodeforcesMembers } from "./fetchers/codeforces";
+import {
+  fetchRandomCfPotdProblem,
+  syncCodeforcesMembers,
+} from "./fetchers/codeforces";
 import { syncLeetCodeMembers } from "./fetchers/leetcode";
 import { computeLeaderboardAndSnapshot } from "./scoring";
 import {
@@ -63,11 +66,36 @@ async function main(): Promise<void> {
     MembersFileSchema,
     readJsonOrDefault("members.json", [])
   );
-  const potd: PotdFile = assertValidPayload(
+  let potd: PotdFile = assertValidPayload(
     "potd.json",
     PotdFileSchema,
     readJsonOrDefault("potd.json", {})
   );
+  let potdUpdated = false;
+  if (potd.date !== todayIst) {
+    try {
+      const randomBeginner = await fetchRandomCfPotdProblem(
+        800,
+        1000,
+        potd.beginner.problemId
+      );
+      potd = {
+        ...potd,
+        date: todayIst,
+        beginner: randomBeginner,
+      };
+      potdUpdated = true;
+      console.log(
+        `[sync] Auto-picked daily Codeforces POTD (${todayIst}): ${randomBeginner.problemId} - ${randomBeginner.title} (${randomBeginner.difficulty})`
+      );
+    } catch (err) {
+      console.warn(
+        `[sync] Failed to fetch random Codeforces POTD; keeping previous POTD: ${
+          err instanceof Error ? err.message : String(err)
+        }`
+      );
+    }
+  }
   const problemCatalog: ProblemCatalog = assertValidPayload(
     "problemCatalog.json",
     ProblemCatalogSchema,
@@ -164,6 +192,10 @@ async function main(): Promise<void> {
   });
 
   // 7. Atomic writes (only executed if ALL schemas pass)
+  if (potdUpdated) {
+    const validatedPotd = assertValidPayload("potd.json", PotdFileSchema, potd);
+    atomicWriteJson("potd.json", validatedPotd);
+  }
   atomicWriteJson("problemCatalog.json", validated.problemCatalog);
   atomicWriteJson("submissions.json", validated.submissions);
   atomicWriteJson("dailySnapshots.json", validated.dailySnapshots);

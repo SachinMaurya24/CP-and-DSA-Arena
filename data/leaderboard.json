@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T14:33:04.036Z",
-  "istDate": "2026-12-28",
+  "generatedAt": "2026-12-29T02:08:57.128Z",
+  "istDate": "2026-12-29",
   "weekStart": "2026-12-28",
   "syncStatus": {
-    "lastSuccessfulSync": "2026-12-28T14:33:04.036Z",
+    "lastSuccessfulSync": "2026-12-29T02:08:57.128Z",
     "status": "ok",
     "cfApiOk": true,
     "lcApiOk": true,
@@ -12,12 +12,12 @@
     "lcErrors": []
   },
   "potd": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "beginner": {
-      "title": "Watermelon",
+      "title": "Equality",
       "platform": "codeforces",
-      "problemId": "4A",
-      "url": "https://codeforces.com/problemset/problem/4/A",
+      "problemId": "1038A",
+      "url": "https://codeforces.com/problemset/problem/1038/A",
       "difficulty": "800"
     },
     "challenge": {
@@ -34,14 +34,12 @@
   },
   "summary": {
     "totalMembers": 1,
-    "activeTodayCount": 1,
-    "activeTodayNames": [
-      "Sachin Maurya"
-    ],
+    "activeTodayCount": 0,
+    "activeTodayNames": [],
     "activeThisWeekCount": 1,
     "weeklyParticipationPct": 100,
     "totalSolvedAllTime": 441,
-    "totalXpToday": 1,
+    "totalXpToday": 0,
     "totalXpWeek": 1
   },
   "awards": {
@@ -91,15 +89,15 @@
       "lcMediumSolved": null,
       "lcHardSolved": null,
       "xp": {
-        "today": 1,
+        "today": 0,
         "week": 1,
         "prevWeek": 38,
         "month": 180.5,
-        "allTime": 1147.5,
-        "cfToday": 1,
+        "allTime": 1151.5,
+        "cfToday": 0,
         "cfWeek": 1,
         "cfMonth": 180.5,
-        "cfAllTime": 1147.5,
+        "cfAllTime": 1151.5,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -110,12 +108,12 @@
         "diminishingReducedToday": false
       },
       "solved": {
-        "today": 1,
+        "today": 0,
         "week": 1,
         "prevWeek": 14,
         "month": 50,
         "allTime": 441,
-        "cfToday": 1,
+        "cfToday": 0,
         "cfWeek": 1,
         "cfMonth": 50,
         "cfAllTime": 441,
@@ -126,8 +124,8 @@
       },
       "difficultyBreakdown": {
         "cf": {
-          "le1000": 267,
-          "r1100_1300": 107,
+          "le1000": 265,
+          "r1100_1300": 109,
           "r1400_1500": 37,
           "r1600_1800": 25,
           "r1900Plus": 5
@@ -145,7 +143,7 @@
       "streak": {
         "current": 2,
         "longest": 47,
-        "activeToday": true
+        "activeToday": false
       },
       "activityCalendar": [
         {
@@ -1111,7 +1109,7 @@
         {
           "date": "2026-11-12",
           "count": 5,
-          "xp": 10
+          "xp": 14
         },
         {
           "date": "2026-11-13",
@@ -1342,6 +1340,11 @@
           "date": "2026-12-28",
           "count": 1,
           "xp": 1
+        },
+        {
+          "date": "2026-12-29",
+          "count": 0,
+          "xp": 0
         }
       ],
       "milestones": [

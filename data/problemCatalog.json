@@ -140,8 +140,8 @@
     "problemId": "2293B",
     "title": "Divisibility and XOR",
     "url": "https://codeforces.com/problemset/problem/2293/B",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 1000,
+    "difficulty": "1000"
   },
   "codeforces:2297A": {
     "platform": "codeforces",
@@ -348,16 +348,16 @@
     "problemId": "2294B",
     "title": "Koshary II",
     "url": "https://codeforces.com/problemset/problem/2294/B",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 800,
+    "difficulty": "800"
   },
   "codeforces:2294A": {
     "platform": "codeforces",
     "problemId": "2294A",
     "title": "Domino String",
     "url": "https://codeforces.com/problemset/problem/2294/A",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 800,
+    "difficulty": "800"
   },
   "codeforces:1223C": {
     "platform": "codeforces",
@@ -420,40 +420,40 @@
     "problemId": "2290E",
     "title": "Avalanche",
     "url": "https://codeforces.com/problemset/problem/2290/E",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 1300,
+    "difficulty": "1300"
   },
   "codeforces:2290D": {
     "platform": "codeforces",
     "problemId": "2290D",
     "title": "Letters Down",
     "url": "https://codeforces.com/problemset/problem/2290/D",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 1100,
+    "difficulty": "1100"
   },
   "codeforces:2290C": {
     "platform": "codeforces",
     "problemId": "2290C",
     "title": "Books on a Shelf",
     "url": "https://codeforces.com/problemset/problem/2290/C",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 900,
+    "difficulty": "900"
   },
   "codeforces:2290B": {
     "platform": "codeforces",
     "problemId": "2290B",
     "title": "Stubborn Pen",
     "url": "https://codeforces.com/problemset/problem/2290/B",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 800,
+    "difficulty": "800"
   },
   "codeforces:2290A": {
     "platform": "codeforces",
     "problemId": "2290A",
     "title": "Three Piles",
     "url": "https://codeforces.com/problemset/problem/2290/A",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 800,
+    "difficulty": "800"
   },
   "codeforces:1810C": {
     "platform": "codeforces",
