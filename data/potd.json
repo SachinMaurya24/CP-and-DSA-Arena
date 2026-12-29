@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "beginner": {
-    "title": "Equality",
+    "title": "All Lengths Subtraction",
     "platform": "codeforces",
-    "problemId": "1038A",
-    "url": "https://codeforces.com/problemset/problem/1038/A",
+    "problemId": "2143A",
+    "url": "https://codeforces.com/problemset/problem/2143/A",
     "difficulty": "800"
   },
   "challenge": {

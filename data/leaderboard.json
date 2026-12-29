@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T10:22:59.338Z",
-  "istDate": "2026-12-29",
+  "generatedAt": "2026-12-29T19:33:34.529Z",
+  "istDate": "2026-12-30",
   "weekStart": "2026-12-28",
   "syncStatus": {
-    "lastSuccessfulSync": "2026-12-29T10:22:59.338Z",
+    "lastSuccessfulSync": "2026-12-29T19:33:34.529Z",
     "status": "ok",
     "cfApiOk": true,
     "lcApiOk": true,
@@ -12,12 +12,12 @@
     "lcErrors": []
   },
   "potd": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "beginner": {
-      "title": "Equality",
+      "title": "All Lengths Subtraction",
       "platform": "codeforces",
-      "problemId": "1038A",
-      "url": "https://codeforces.com/problemset/problem/1038/A",
+      "problemId": "2143A",
+      "url": "https://codeforces.com/problemset/problem/2143/A",
       "difficulty": "800"
     },
     "challenge": {
@@ -38,39 +38,39 @@
     "activeTodayNames": [],
     "activeThisWeekCount": 1,
     "weeklyParticipationPct": 100,
-    "totalSolvedAllTime": 441,
+    "totalSolvedAllTime": 443,
     "totalXpToday": 0,
-    "totalXpWeek": 1
+    "totalXpWeek": 8
   },
   "awards": {
     "weeklyMvp": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 1,
-      "label": "1 XP",
-      "subtitle": "1 solved this week"
+      "value": 8,
+      "label": "8 XP",
+      "subtitle": "3 solved this week"
     },
     "biggestClimber": null,
     "ironStreak": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 2,
-      "label": "2d streak",
+      "value": 3,
+      "label": "3d streak",
       "subtitle": "Longest: 47d"
     },
     "personalBest": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 80,
-      "label": "80 XP PB",
+      "value": 80.5,
+      "label": "80.5 XP PB",
       "subtitle": "All-time weekly high"
     },
     "consistencyAward": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 1,
-      "label": "1/7 days",
-      "subtitle": "1 XP earned"
+      "value": 2,
+      "label": "2/7 days",
+      "subtitle": "8 XP earned"
     },
     "comebackAward": null
   },
@@ -81,7 +81,7 @@
       "year": 1,
       "cfHandle": "Borachii",
       "lcUsername": null,
-      "cfRating": 1226,
+      "cfRating": 1214,
       "cfMaxRating": 1360,
       "cfRank": "pupil",
       "lcTotalSolved": null,
@@ -90,14 +90,14 @@
       "lcHardSolved": null,
       "xp": {
         "today": 0,
-        "week": 1,
+        "week": 8,
         "prevWeek": 38,
-        "month": 180.5,
-        "allTime": 1151.5,
+        "month": 192.5,
+        "allTime": 1163.5,
         "cfToday": 0,
-        "cfWeek": 1,
-        "cfMonth": 180.5,
-        "cfAllTime": 1151.5,
+        "cfWeek": 8,
+        "cfMonth": 192.5,
+        "cfAllTime": 1163.5,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -109,14 +109,14 @@
       },
       "solved": {
         "today": 0,
-        "week": 1,
+        "week": 3,
         "prevWeek": 14,
-        "month": 50,
-        "allTime": 441,
+        "month": 52,
+        "allTime": 443,
         "cfToday": 0,
-        "cfWeek": 1,
-        "cfMonth": 50,
-        "cfAllTime": 441,
+        "cfWeek": 3,
+        "cfMonth": 52,
+        "cfAllTime": 443,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -125,7 +125,7 @@
       "difficultyBreakdown": {
         "cf": {
           "le1000": 265,
-          "r1100_1300": 109,
+          "r1100_1300": 111,
           "r1400_1500": 37,
           "r1600_1800": 25,
           "r1900Plus": 5
@@ -136,12 +136,12 @@
           "hard": 0
         }
       },
-      "personalBestWeeklyXp": 80,
+      "personalBestWeeklyXp": 80.5,
       "isNewPersonalBest": false,
-      "activeDaysThisWeek": 1,
-      "contestsParticipated": 26,
+      "activeDaysThisWeek": 2,
+      "contestsParticipated": 27,
       "streak": {
-        "current": 2,
+        "current": 3,
         "longest": 47,
         "activeToday": false
       },
@@ -1254,12 +1254,12 @@
         {
           "date": "2026-12-11",
           "count": 4,
-          "xp": 9
+          "xp": 11
         },
         {
           "date": "2026-12-12",
           "count": 3,
-          "xp": 17.5
+          "xp": 20.5
         },
         {
           "date": "2026-12-13",
@@ -1343,6 +1343,11 @@
         },
         {
           "date": "2026-12-29",
+          "count": 2,
+          "xp": 7
+        },
+        {
+          "date": "2026-12-30",
           "count": 0,
           "xp": 0
         }
@@ -1359,6 +1364,44 @@
         "1400+ CF Crusher"
       ],
       "recentSubmissions": [
+        {
+          "problemKey": "codeforces:2301B",
+          "platform": "codeforces",
+          "problemId": "2301B",
+          "title": "Eating Contest",
+          "url": "https://codeforces.com/problemset/problem/2301/B",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1798556147000,
+          "istDate": "2026-12-29",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:2301A",
+          "platform": "codeforces",
+          "problemId": "2301A",
+          "title": "Deletion Game",
+          "url": "https://codeforces.com/problemset/problem/2301/A",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1798555466000,
+          "istDate": "2026-12-29",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
         {
           "problemKey": "codeforces:1900A",
           "platform": "codeforces",
@@ -1422,8 +1465,8 @@
           "problemId": "2300A",
           "title": "Blue Candies Only",
           "url": "https://codeforces.com/problemset/problem/2300/A",
-          "rating": null,
-          "difficulty": "Unrated",
+          "rating": 800,
+          "difficulty": "800",
           "timestamp": 1798382634000,
           "istDate": "2026-12-27",
           "baseXp": 1,
@@ -1441,8 +1484,8 @@
           "problemId": "2300B",
           "title": "Fish Love Bottle",
           "url": "https://codeforces.com/problemset/problem/2300/B",
-          "rating": null,
-          "difficulty": "Unrated",
+          "rating": 900,
+          "difficulty": "900",
           "timestamp": 1798382112000,
           "istDate": "2026-12-27",
           "baseXp": 1,
@@ -1574,8 +1617,8 @@
           "problemId": "2304B",
           "title": "The Last Piece",
           "url": "https://codeforces.com/problemset/problem/2304/B",
-          "rating": null,
-          "difficulty": "Unrated",
+          "rating": 800,
+          "difficulty": "800",
           "timestamp": 1797952585000,
           "istDate": "2026-12-22",
           "baseXp": 1,
@@ -1593,52 +1636,14 @@
           "problemId": "2304C",
           "title": "Minimum Difference",
           "url": "https://codeforces.com/problemset/problem/2304/C",
-          "rating": null,
-          "difficulty": "Unrated",
+          "rating": 900,
+          "difficulty": "900",
           "timestamp": 1797951566000,
           "istDate": "2026-12-22",
           "baseXp": 1,
           "effectiveXp": 1,
           "bonusXp": 0,
           "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:2304A",
-          "platform": "codeforces",
-          "problemId": "2304A",
-          "title": "Tired Knights",
-          "url": "https://codeforces.com/problemset/problem/2304/A",
-          "rating": null,
-          "difficulty": "Unrated",
-          "timestamp": 1797950605000,
-          "istDate": "2026-12-22",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:459B",
-          "platform": "codeforces",
-          "problemId": "459B",
-          "title": "Pashmak and Flowers",
-          "url": "https://codeforces.com/problemset/problem/459/B",
-          "rating": 1300,
-          "difficulty": "1300",
-          "timestamp": 1797867868000,
-          "istDate": "2026-12-21",
-          "baseXp": 3,
-          "effectiveXp": 3,
-          "bonusXp": 0,
-          "xpEarned": 3,
           "isDiminished": false,
           "isPotd": false,
           "isUpsolve": false,

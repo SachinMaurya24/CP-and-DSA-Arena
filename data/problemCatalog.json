@@ -20,16 +20,16 @@
     "problemId": "2300A",
     "title": "Blue Candies Only",
     "url": "https://codeforces.com/problemset/problem/2300/A",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 800,
+    "difficulty": "800"
   },
   "codeforces:2300B": {
     "platform": "codeforces",
     "problemId": "2300B",
     "title": "Fish Love Bottle",
     "url": "https://codeforces.com/problemset/problem/2300/B",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 900,
+    "difficulty": "900"
   },
   "codeforces:1985G": {
     "platform": "codeforces",
@@ -84,24 +84,24 @@
     "problemId": "2304B",
     "title": "The Last Piece",
     "url": "https://codeforces.com/problemset/problem/2304/B",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 800,
+    "difficulty": "800"
   },
   "codeforces:2304C": {
     "platform": "codeforces",
     "problemId": "2304C",
     "title": "Minimum Difference",
     "url": "https://codeforces.com/problemset/problem/2304/C",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 900,
+    "difficulty": "900"
   },
   "codeforces:2304A": {
     "platform": "codeforces",
     "problemId": "2304A",
     "title": "Tired Knights",
     "url": "https://codeforces.com/problemset/problem/2304/A",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 800,
+    "difficulty": "800"
   },
   "codeforces:459B": {
     "platform": "codeforces",
@@ -148,8 +148,8 @@
     "problemId": "2297A",
     "title": "Insert a Number",
     "url": "https://codeforces.com/problemset/problem/2297/A",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 800,
+    "difficulty": "800"
   },
   "codeforces:1701C": {
     "platform": "codeforces",
@@ -196,40 +196,40 @@
     "problemId": "2295E",
     "title": "Division Path",
     "url": "https://codeforces.com/problemset/problem/2295/E",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 1300,
+    "difficulty": "1300"
   },
   "codeforces:2295D": {
     "platform": "codeforces",
     "problemId": "2295D",
     "title": "Big Jumps",
     "url": "https://codeforces.com/problemset/problem/2295/D",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 1100,
+    "difficulty": "1100"
   },
   "codeforces:2295C": {
     "platform": "codeforces",
     "problemId": "2295C",
     "title": "Tedious Problem",
     "url": "https://codeforces.com/problemset/problem/2295/C",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 900,
+    "difficulty": "900"
   },
   "codeforces:2295B": {
     "platform": "codeforces",
     "problemId": "2295B",
     "title": "Banana Boxes",
     "url": "https://codeforces.com/problemset/problem/2295/B",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 800,
+    "difficulty": "800"
   },
   "codeforces:2295A": {
     "platform": "codeforces",
     "problemId": "2295A",
     "title": "Keys and Lockers",
     "url": "https://codeforces.com/problemset/problem/2295/A",
-    "rating": null,
-    "difficulty": "Unrated"
+    "rating": 800,
+    "difficulty": "800"
   },
   "codeforces:1913C": {
     "platform": "codeforces",
@@ -3524,6 +3524,22 @@
     "problemId": "2167A",
     "title": "Square?",
     "url": "https://codeforces.com/problemset/problem/2167/A",
+    "rating": 800,
+    "difficulty": "800"
+  },
+  "codeforces:2301B": {
+    "platform": "codeforces",
+    "problemId": "2301B",
+    "title": "Eating Contest",
+    "url": "https://codeforces.com/problemset/problem/2301/B",
+    "rating": 800,
+    "difficulty": "800"
+  },
+  "codeforces:2301A": {
+    "platform": "codeforces",
+    "problemId": "2301A",
+    "title": "Deletion Game",
+    "url": "https://codeforces.com/problemset/problem/2301/A",
     "rating": 800,
     "difficulty": "800"
   }
