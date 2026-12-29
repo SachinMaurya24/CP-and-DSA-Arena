@@ -49,5 +49,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore(data): automated IST stats sync"
-          git pull --rebase origin main
-          git push origin main
+          git pull --rebase origin master
+          git push origin master
