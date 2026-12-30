@@ -208,10 +208,35 @@ export async function loadLiveLeaderboard(): Promise<{
   leaderboard: LeaderboardOutput;
   backend: BackendInfo;
 }> {
-  const leaderboard = await readDataJson<LeaderboardOutput | null>("leaderboard.json", null);
-  if (!leaderboard) {
+  const [storedLeaderboard, rawMembers, rawPotd, rawSubmissions, rawSnapshots] = await Promise.all([
+    readDataJson<LeaderboardOutput | null>("leaderboard.json", null),
+    readDataJson<MemberInput[]>("members.json", []),
+    readDataJson<PotdFile>("potd.json", {} as PotdFile),
+    readDataJson<SubmissionsFile>("submissions.json", {}),
+    readDataJson<DailySnapshots>("dailySnapshots.json", []),
+  ]);
+  if (!storedLeaderboard) {
     throw new Error("data/leaderboard.json not found. Run `npm run sync` first.");
   }
+
+  // The persisted leaderboard is a sync snapshot. Its rolling day/week windows
+  // become stale at midnight even when no submissions have changed, so rebuild
+  // the response from canonical data for the current IST date on every read.
+  const members = assertValidPayload("members.json", MembersFileSchema, rawMembers);
+  const potd = assertValidPayload("potd.json", PotdFileSchema, rawPotd);
+  const submissions = assertValidPayload("submissions.json", SubmissionsFileSchema, rawSubmissions);
+  const dailySnapshots = assertValidPayload("dailySnapshots.json", DailySnapshotsSchema, rawSnapshots);
+  const now = new Date();
+  const { leaderboard } = computeLeaderboardAndSnapshot({
+    members,
+    submissionsStore: submissions,
+    potd,
+    dailySnapshots,
+    contestEndTimes: {},
+    syncStatus: storedLeaderboard.syncStatus,
+    nowIso: now.toISOString(),
+    todayIst: toIstDateString(now),
+  });
   return {
     leaderboard,
     backend: getBackendInfo(),

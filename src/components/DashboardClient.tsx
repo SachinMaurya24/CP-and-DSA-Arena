@@ -88,6 +88,33 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
     return () => window.clearTimeout(timer);
   }, [toast]);
 
+  useEffect(() => {
+    let active = true;
+    const refreshCurrentWindows = async () => {
+      try {
+        const response = await fetch("/api/leaderboard", { cache: "no-store" });
+        if (!response.ok) return;
+        const payload = await response.json();
+        if (active && payload.leaderboard) {
+          setData(payload.leaderboard);
+          if (payload.backend) setBackend(payload.backend);
+        }
+      } catch {
+        // Keep showing the last good leaderboard if a background refresh fails.
+      }
+    };
+    const onVisible = () => {
+      if (document.visibilityState === "visible") void refreshCurrentWindows();
+    };
+    const timer = window.setInterval(() => void refreshCurrentWindows(), 5 * 60 * 1000);
+    document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      active = false;
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", onVisible);
+    };
+  }, []);
+
   const handleFullSync = useCallback(async () => {
     if (syncing) return;
     setSyncing(true);
