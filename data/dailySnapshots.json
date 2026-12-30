@@ -55,5 +55,24 @@
     "memberWeeklyXp": {
       "sachin-maurya": 9
     }
+  },
+  {
+    "date": "2026-12-31",
+    "activeMembers": 0,
+    "totalMembers": 1,
+    "totalGroupXp": 10,
+    "weeklyParticipationPct": 100,
+    "top5": [
+      {
+        "id": "sachin-maurya",
+        "name": "Sachin Maurya",
+        "xpToday": 0,
+        "xpWeek": 10,
+        "solvedToday": 0
+      }
+    ],
+    "memberWeeklyXp": {
+      "sachin-maurya": 10
+    }
   }
 ]

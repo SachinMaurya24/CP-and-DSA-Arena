@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T10:13:58.489Z",
-  "istDate": "2026-12-30",
+  "generatedAt": "2026-12-30T18:58:33.198Z",
+  "istDate": "2026-12-31",
   "weekStart": "2026-12-28",
   "syncStatus": {
-    "lastSuccessfulSync": "2026-12-30T10:13:58.489Z",
+    "lastSuccessfulSync": "2026-12-30T18:58:33.198Z",
     "status": "ok",
     "cfApiOk": true,
     "lcApiOk": true,
@@ -12,12 +12,12 @@
     "lcErrors": []
   },
   "potd": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "beginner": {
-      "title": "All Lengths Subtraction",
+      "title": "Twin Permutations",
       "platform": "codeforces",
-      "problemId": "2143A",
-      "url": "https://codeforces.com/problemset/problem/2143/A",
+      "problemId": "1831A",
+      "url": "https://codeforces.com/problemset/problem/1831/A",
       "difficulty": "800"
     },
     "challenge": {
@@ -34,23 +34,21 @@
   },
   "summary": {
     "totalMembers": 1,
-    "activeTodayCount": 1,
-    "activeTodayNames": [
-      "Sachin Maurya"
-    ],
+    "activeTodayCount": 0,
+    "activeTodayNames": [],
     "activeThisWeekCount": 1,
     "weeklyParticipationPct": 100,
-    "totalSolvedAllTime": 444,
-    "totalXpToday": 1,
-    "totalXpWeek": 9
+    "totalSolvedAllTime": 445,
+    "totalXpToday": 0,
+    "totalXpWeek": 10
   },
   "awards": {
     "weeklyMvp": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 9,
-      "label": "9 XP",
-      "subtitle": "4 solved this week"
+      "value": 10,
+      "label": "10 XP",
+      "subtitle": "5 solved this week"
     },
     "biggestClimber": null,
     "ironStreak": {
@@ -72,7 +70,7 @@
       "name": "Sachin Maurya",
       "value": 3,
       "label": "3/7 days",
-      "subtitle": "9 XP earned"
+      "subtitle": "10 XP earned"
     },
     "comebackAward": null
   },
@@ -91,15 +89,15 @@
       "lcMediumSolved": null,
       "lcHardSolved": null,
       "xp": {
-        "today": 1,
-        "week": 9,
+        "today": 0,
+        "week": 10,
         "prevWeek": 38,
-        "month": 193.5,
-        "allTime": 1164.5,
-        "cfToday": 1,
-        "cfWeek": 9,
-        "cfMonth": 193.5,
-        "cfAllTime": 1164.5,
+        "month": 194.5,
+        "allTime": 1165.5,
+        "cfToday": 0,
+        "cfWeek": 10,
+        "cfMonth": 194.5,
+        "cfAllTime": 1165.5,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -110,15 +108,15 @@
         "diminishingReducedToday": false
       },
       "solved": {
-        "today": 1,
-        "week": 4,
+        "today": 0,
+        "week": 5,
         "prevWeek": 14,
-        "month": 53,
-        "allTime": 444,
-        "cfToday": 1,
-        "cfWeek": 4,
-        "cfMonth": 53,
-        "cfAllTime": 444,
+        "month": 54,
+        "allTime": 445,
+        "cfToday": 0,
+        "cfWeek": 5,
+        "cfMonth": 54,
+        "cfAllTime": 445,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -126,7 +124,7 @@
       },
       "difficultyBreakdown": {
         "cf": {
-          "le1000": 266,
+          "le1000": 267,
           "r1100_1300": 111,
           "r1400_1500": 37,
           "r1600_1800": 25,
@@ -145,7 +143,7 @@
       "streak": {
         "current": 4,
         "longest": 47,
-        "activeToday": true
+        "activeToday": false
       },
       "activityCalendar": [
         {
@@ -1350,8 +1348,13 @@
         },
         {
           "date": "2026-12-30",
-          "count": 1,
-          "xp": 1
+          "count": 2,
+          "xp": 2
+        },
+        {
+          "date": "2026-12-31",
+          "count": 0,
+          "xp": 0
         }
       ],
       "milestones": [
@@ -1366,6 +1369,25 @@
         "1400+ CF Crusher"
       ],
       "recentSubmissions": [
+        {
+          "problemKey": "codeforces:1560A",
+          "platform": "codeforces",
+          "problemId": "1560A",
+          "title": "Dislike of Threes",
+          "url": "https://codeforces.com/problemset/problem/1560/A",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1798644506000,
+          "istDate": "2026-12-30",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
         {
           "problemKey": "codeforces:1791D",
           "platform": "codeforces",
@@ -1627,25 +1649,6 @@
           "effectiveXp": 3,
           "bonusXp": 0,
           "xpEarned": 3,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:2304B",
-          "platform": "codeforces",
-          "problemId": "2304B",
-          "title": "The Last Piece",
-          "url": "https://codeforces.com/problemset/problem/2304/B",
-          "rating": 800,
-          "difficulty": "800",
-          "timestamp": 1797952585000,
-          "istDate": "2026-12-22",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
           "isDiminished": false,
           "isPotd": false,
           "isUpsolve": false,

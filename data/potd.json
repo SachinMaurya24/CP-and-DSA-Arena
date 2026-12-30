@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "beginner": {
-    "title": "All Lengths Subtraction",
+    "title": "Twin Permutations",
     "platform": "codeforces",
-    "problemId": "2143A",
-    "url": "https://codeforces.com/problemset/problem/2143/A",
+    "problemId": "1831A",
+    "url": "https://codeforces.com/problemset/problem/1831/A",
     "difficulty": "800"
   },
   "challenge": {

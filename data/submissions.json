@@ -5328,6 +5328,18 @@
         "istDate": "2026-12-30",
         "participantType": "PRACTICE",
         "contestId": 1791
+      },
+      "codeforces:1560A": {
+        "platform": "codeforces",
+        "problemId": "1560A",
+        "title": "Dislike of Threes",
+        "url": "https://codeforces.com/problemset/problem/1560/A",
+        "rating": 800,
+        "difficulty": "800",
+        "timestamp": 1798644506000,
+        "istDate": "2026-12-30",
+        "participantType": "PRACTICE",
+        "contestId": 1560
       }
     },
     "contests": {
