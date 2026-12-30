@@ -61,31 +61,39 @@ export async function runLeaderboardSync(options: SyncRunOptions = {}): Promise<
   const todayIst = toIstDateString(nowDate);
 
   // 1. Load & validate all datasets
-  const rawMembers = options.overrideMembers ?? (await readDataJson<MemberInput[]>("members.json", []));
-  const members: MemberInput[] = assertValidPayload("members.json", MembersFileSchema, rawMembers);
+  // These reads are independent. Fetching them together avoids stacking backend
+  // latency (especially when the configured store is GitHub or hosted Redis).
+  const [storedMembers, storedPotd, rawProblemCatalog, rawSubmissions, rawDailySnapshots, prevLeaderboard] =
+    await Promise.all([
+      options.overrideMembers
+        ? Promise.resolve(options.overrideMembers)
+        : readDataJson<MemberInput[]>("members.json", []),
+      options.overridePotd
+        ? Promise.resolve(options.overridePotd)
+        : readDataJson<PotdFile>("potd.json", {} as PotdFile),
+      readDataJson<ProblemCatalog>("problemCatalog.json", {}),
+      readDataJson<SubmissionsFile>("submissions.json", {}),
+      readDataJson<DailySnapshots>("dailySnapshots.json", []),
+      readDataJson<LeaderboardOutput | null>("leaderboard.json", null),
+    ]);
 
-  const rawPotd = options.overridePotd ?? (await readDataJson<PotdFile>("potd.json", {} as PotdFile));
-  const potd: PotdFile = assertValidPayload("potd.json", PotdFileSchema, rawPotd);
-
+  const members: MemberInput[] = assertValidPayload("members.json", MembersFileSchema, storedMembers);
+  const potd: PotdFile = assertValidPayload("potd.json", PotdFileSchema, storedPotd);
   const problemCatalog: ProblemCatalog = assertValidPayload(
     "problemCatalog.json",
     ProblemCatalogSchema,
-    await readDataJson<ProblemCatalog>("problemCatalog.json", {})
+    rawProblemCatalog
   );
-
   const submissions: SubmissionsFile = assertValidPayload(
     "submissions.json",
     SubmissionsFileSchema,
-    await readDataJson<SubmissionsFile>("submissions.json", {})
+    rawSubmissions
   );
-
   const dailySnapshots: DailySnapshots = assertValidPayload(
     "dailySnapshots.json",
     DailySnapshotsSchema,
-    await readDataJson<DailySnapshots>("dailySnapshots.json", [])
+    rawDailySnapshots
   );
-
-  const prevLeaderboard = await readDataJson<LeaderboardOutput | null>("leaderboard.json", null);
 
   // Initialize submission stores for all active members
   for (const member of members) {

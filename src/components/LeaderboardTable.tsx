@@ -105,13 +105,29 @@ export function LeaderboardTable({ members, onSelectMember }: LeaderboardTablePr
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const ranked = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const previousRanks = new Map(
+  const previousRanks = useMemo(
+    () => new Map(
       [...members]
         .sort((a, b) => b.xp.prevWeek - a.xp.prevWeek || b.solved.prevWeek - a.solved.prevWeek || a.name.localeCompare(b.name))
         .map((member, index) => [member.id, index + 1])
-    );
+    ),
+    [members]
+  );
+
+  const searchIndex = useMemo(
+    () => new Map(
+      members.map((member) => [
+        member.id,
+        [member.name, member.cfHandle, member.lcUsername]
+          .filter((value): value is string => Boolean(value))
+          .map((value) => value.toLowerCase()),
+      ])
+    ),
+    [members]
+  );
+
+  const ranked = useMemo(() => {
+    const q = query.trim().toLowerCase();
     const mapped = members.map((member) => {
       const { xp, solved } = getMetric(member, platform, time);
       return { member, xp, solved, previousRank: previousRanks.get(member.id) ?? members.length };
@@ -129,14 +145,8 @@ export function LeaderboardTable({ members, onSelectMember }: LeaderboardTablePr
     const withRanks = mapped.map((item, idx) => ({ ...item, rank: idx + 1 }));
     if (!q) return withRanks;
 
-    return withRanks.filter(({ member }) => {
-      return (
-        member.name.toLowerCase().includes(q) ||
-        (member.cfHandle?.toLowerCase().includes(q) ?? false) ||
-        (member.lcUsername?.toLowerCase().includes(q) ?? false)
-      );
-    });
-  }, [members, platform, time, query]);
+    return withRanks.filter(({ member }) => searchIndex.get(member.id)?.some((value) => value.includes(q)));
+  }, [members, platform, time, query, previousRanks, searchIndex]);
 
   return (
     <section className="panel-obsidian overflow-hidden rounded-2xl">

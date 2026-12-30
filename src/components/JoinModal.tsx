@@ -116,11 +116,11 @@ export function JoinModal({ open, backend, onClose, onSuccess }: JoinModalProps)
                 id="join-modal-title"
                 className="font-display text-base font-semibold tracking-tight text-slate-900"
               >
-                Add Your Handle to the Board
+                Set Up Your Dashboard
               </h2>
               <p className="mt-0.5 flex items-center gap-1.5 text-xs text-slate-500">
                 <Zap className="h-3 w-3 text-teal-700" />
-                Zero verification · Instant live CF &amp; LC sync
+                No password · Live CF &amp; LC sync
               </p>
             </div>
           </div>
@@ -211,8 +211,8 @@ export function JoinModal({ open, backend, onClose, onSuccess }: JoinModalProps)
           </div>
 
           <p className="text-[11px] leading-relaxed text-slate-500">
-            At least one handle is required. We immediately pull your public submissions and save
-            your profile to{" "}
+            At least one handle is required. We immediately pull public submissions. This profile
+            also appears on the shared leaderboard and is saved to{" "}
             <span className="font-mono text-slate-700">
               {backend.mode === "upstash"
                 ? "Upstash KV database"
@@ -258,7 +258,7 @@ export function JoinModal({ open, backend, onClose, onSuccess }: JoinModalProps)
               ) : (
                 <>
                   <CheckCircle2 className="h-3.5 w-3.5" />
-                  <span>Save ID &amp; Join Now</span>
+                  <span>Save profile &amp; sync</span>
                 </>
               )}
             </button>

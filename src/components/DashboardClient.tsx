@@ -13,6 +13,7 @@ import { PodiumCards } from "./PodiumCards";
 import { PotdBanner } from "./PotdBanner";
 import { ScoringRulesModal } from "./ScoringRulesModal";
 import { WhatsAppDigest } from "./WhatsAppDigest";
+import { PersonalDashboard } from "./PersonalDashboard";
 
 interface DashboardClientProps {
   initialData: LeaderboardOutput;
@@ -28,6 +29,19 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
   const [syncing, setSyncing] = useState(false);
   const [selectedMemberId, setSelectedMemberId] = useState<string | null>(null);
   const [toast, setToast] = useState<string | null>(null);
+  const [profileId, setProfileId] = useState<string | null>(null);
+  const [profileReady, setProfileReady] = useState(false);
+
+  useEffect(() => {
+    setProfileId(window.localStorage.getItem("cp-leaderboard-profile-id"));
+    setProfileReady(true);
+  }, []);
+
+  useEffect(() => {
+    if (!profileReady) return;
+    if (profileId) window.localStorage.setItem("cp-leaderboard-profile-id", profileId);
+    else window.localStorage.removeItem("cp-leaderboard-profile-id");
+  }, [profileId, profileReady]);
 
   const showToast = useCallback((text: string) => setToast(text), []);
   useEffect(() => {
@@ -59,6 +73,10 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
     () => data.members.find((member) => member.id === selectedMemberId) ?? null,
     [data.members, selectedMemberId]
   );
+  const profileMember = useMemo(
+    () => data.members.find((member) => member.id === profileId) ?? null,
+    [data.members, profileId]
+  );
 
   return (
     <div className="min-h-screen bg-[#f7f8fa] text-slate-900">
@@ -85,7 +103,7 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <button onClick={() => setJoinOpen(true)} className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-slate-700">
-                <UserPlus className="h-4 w-4" /> Join the board
+                <UserPlus className="h-4 w-4" /> Set up your dashboard
               </button>
               <Link href="/leaderboard" className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-800 hover:bg-slate-50">
                 View leaderboard <ArrowRight className="h-4 w-4" />
@@ -99,6 +117,8 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
             <div className="border-l border-slate-300/80 pl-3"><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">XP this week</p><p className="mt-2 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">{data.summary.totalXpWeek}</p></div>
           </div>
         </section>
+
+        {profileMember && <PersonalDashboard member={profileMember} members={data.members} onSelect={setProfileId} onClear={() => setProfileId(null)} />}
 
         <div className="py-7">
           <CommunitySideQuests members={data.members} totalXpWeek={data.summary.totalXpWeek} onSelectMember={setSelectedMemberId} />
@@ -137,7 +157,7 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
       </main>
 
       {toast && <div role="status" className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm shadow-lg"><CheckCircle2 className="h-4 w-4 text-emerald-700" />{toast}</div>}
-      <JoinModal open={joinOpen} backend={backend} onClose={() => setJoinOpen(false)} onSuccess={({ leaderboard, backend: nextBackend, memberName, memberId }) => { setData(leaderboard); setBackend(nextBackend); setSelectedMemberId(memberId); showToast(`${memberName} joined the board.`); }} />
+      <JoinModal open={joinOpen} backend={backend} onClose={() => setJoinOpen(false)} onSuccess={({ leaderboard, backend: nextBackend, memberName, memberId }) => { setData(leaderboard); setBackend(nextBackend); setProfileId(memberId); showToast(`${memberName}'s dashboard is ready.`); }} />
       <ScoringRulesModal open={rulesOpen} onClose={() => setRulesOpen(false)} />
       <WhatsAppDigest data={data} open={digestOpen} onClose={() => setDigestOpen(false)} />
       <MemberModal member={selectedMember} onClose={() => setSelectedMemberId(null)} onLeaderboardUpdated={(next, nextBackend, message) => { setData(next); if (nextBackend) setBackend(nextBackend); if (message) showToast(message); }} />
