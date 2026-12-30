@@ -1,14 +1,13 @@
 "use client";
 
-import { Activity, ArrowUpRight, BarChart3, Flame, Gauge, Sparkles, X } from "lucide-react";
+import { Activity, ArrowUpRight, BarChart3, Flame, Gauge, LogIn, Sparkles, X } from "lucide-react";
 import type { ComputedMember } from "@/lib/types";
 import { ActivityHeatmap } from "./ActivityHeatmap";
 import { ActivitySparkline } from "./Sparkline2D";
 
 interface PersonalDashboardProps {
   member: ComputedMember;
-  members: ComputedMember[];
-  onSelect: (id: string) => void;
+  onChangeProfile: () => void;
   onClear: () => void;
 }
 
@@ -53,7 +52,7 @@ function getPracticeFocus(member: ComputedMember) {
   };
 }
 
-export function PersonalDashboard({ member, members, onSelect, onClear }: PersonalDashboardProps) {
+export function PersonalDashboard({ member, onChangeProfile, onClear }: PersonalDashboardProps) {
   const focus = getPracticeFocus(member);
   const solved = member.solved.allTime;
   const weeklyGoal = 5;
@@ -69,10 +68,7 @@ export function PersonalDashboard({ member, members, onSelect, onClear }: Person
             <p className="mt-1 text-sm text-slate-400">A snapshot of your progress and a next step picked from your solve history.</p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <label htmlFor="profile-picker" className="sr-only">Choose dashboard profile</label>
-            <select id="profile-picker" value={member.id} onChange={(event) => onSelect(event.target.value)} className="max-w-48 rounded-lg border border-white/15 bg-white/10 px-3 py-2 text-xs text-white outline-none focus:border-white/40">
-              {members.map((item) => <option className="text-slate-900" key={item.id} value={item.id}>{item.name}</option>)}
-            </select>
+            <button type="button" onClick={onChangeProfile} className="inline-flex items-center gap-1 rounded-lg border border-white/15 px-3 py-2 text-xs text-slate-300 hover:bg-white/10"><LogIn className="h-3.5 w-3.5" /> Switch profile</button>
             <button type="button" onClick={onClear} className="inline-flex items-center gap-1 rounded-lg border border-white/15 px-3 py-2 text-xs text-slate-300 hover:bg-white/10"><X className="h-3.5 w-3.5" /> Hide</button>
           </div>
         </div>

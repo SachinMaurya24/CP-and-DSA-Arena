@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, RefreshCw, UserPlus } from "lucide-react";
+import { ArrowRight, CheckCircle2, LogIn, RefreshCw } from "lucide-react";
 import type { BackendInfo } from "@/lib/backend/storage";
 import type { LeaderboardOutput } from "@/lib/types";
 import { Header } from "./Header";
@@ -14,6 +14,7 @@ import { PotdBanner } from "./PotdBanner";
 import { ScoringRulesModal } from "./ScoringRulesModal";
 import { WhatsAppDigest } from "./WhatsAppDigest";
 import { PersonalDashboard } from "./PersonalDashboard";
+import { PersonalLoginModal } from "./PersonalLoginModal";
 
 interface DashboardClientProps {
   initialData: LeaderboardOutput;
@@ -26,14 +27,22 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
   const [rulesOpen, setRulesOpen] = useState(false);
   const [digestOpen, setDigestOpen] = useState(false);
   const [joinOpen, setJoinOpen] = useState(false);
+  const [personalLoginOpen, setPersonalLoginOpen] = useState(false);
   const [syncing, setSyncing] = useState(false);
   const [selectedMemberId, setSelectedMemberId] = useState<string | null>(null);
   const [toast, setToast] = useState<string | null>(null);
   const [profileId, setProfileId] = useState<string | null>(null);
+  const [personalProfile, setPersonalProfile] = useState<import("@/lib/types").ComputedMember | null>(null);
   const [profileReady, setProfileReady] = useState(false);
 
   useEffect(() => {
     setProfileId(window.localStorage.getItem("cp-leaderboard-profile-id"));
+    try {
+      const storedProfile = window.localStorage.getItem("cp-personal-profile");
+      if (storedProfile) setPersonalProfile(JSON.parse(storedProfile));
+    } catch {
+      window.localStorage.removeItem("cp-personal-profile");
+    }
     setProfileReady(true);
   }, []);
 
@@ -74,8 +83,8 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
     [data.members, selectedMemberId]
   );
   const profileMember = useMemo(
-    () => data.members.find((member) => member.id === profileId) ?? null,
-    [data.members, profileId]
+    () => personalProfile ?? data.members.find((member) => member.id === profileId) ?? null,
+    [data.members, personalProfile, profileId]
   );
 
   return (
@@ -87,6 +96,7 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
         syncing={syncing}
         onSyncNow={handleFullSync}
         onOpenJoin={() => setJoinOpen(true)}
+        onOpenProfile={() => setPersonalLoginOpen(true)}
         onOpenRules={() => setRulesOpen(true)}
         onOpenDigest={() => setDigestOpen(true)}
       />
@@ -102,8 +112,8 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
               A shared record of the problems we solve, the streaks we build, and the progress we make together.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <button onClick={() => setJoinOpen(true)} className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-slate-700">
-                <UserPlus className="h-4 w-4" /> Set up your dashboard
+              <button onClick={() => setPersonalLoginOpen(true)} className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-slate-700">
+                <LogIn className="h-4 w-4" /> Personal login
               </button>
               <Link href="/leaderboard" className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-800 hover:bg-slate-50">
                 View leaderboard <ArrowRight className="h-4 w-4" />
@@ -118,7 +128,7 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
           </div>
         </section>
 
-        {profileMember && <PersonalDashboard member={profileMember} members={data.members} onSelect={setProfileId} onClear={() => setProfileId(null)} />}
+        {profileMember && <PersonalDashboard member={profileMember} onChangeProfile={() => setPersonalLoginOpen(true)} onClear={() => { setPersonalProfile(null); window.localStorage.removeItem("cp-personal-profile"); setProfileId(null); }} />}
 
         <div className="py-7">
           <CommunitySideQuests members={data.members} totalXpWeek={data.summary.totalXpWeek} onSelectMember={setSelectedMemberId} />
@@ -158,6 +168,7 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
 
       {toast && <div role="status" className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm shadow-lg"><CheckCircle2 className="h-4 w-4 text-emerald-700" />{toast}</div>}
       <JoinModal open={joinOpen} backend={backend} onClose={() => setJoinOpen(false)} onSuccess={({ leaderboard, backend: nextBackend, memberName, memberId }) => { setData(leaderboard); setBackend(nextBackend); setProfileId(memberId); showToast(`${memberName}'s dashboard is ready.`); }} />
+      <PersonalLoginModal open={personalLoginOpen} onClose={() => setPersonalLoginOpen(false)} onLogin={(profile) => { setPersonalProfile(profile); window.localStorage.setItem("cp-personal-profile", JSON.stringify(profile)); showToast("Your personal dashboard is open."); }} />
       <ScoringRulesModal open={rulesOpen} onClose={() => setRulesOpen(false)} />
       <WhatsAppDigest data={data} open={digestOpen} onClose={() => setDigestOpen(false)} />
       <MemberModal member={selectedMember} onClose={() => setSelectedMemberId(null)} onLeaderboardUpdated={(next, nextBackend, message) => { setData(next); if (nextBackend) setBackend(nextBackend); if (message) showToast(message); }} />
