@@ -189,7 +189,7 @@ export async function syncLeetCodeMembers(
             const difficulty =
               q?.difficulty === "Easy" || q?.difficulty === "Medium" || q?.difficulty === "Hard"
                 ? q.difficulty
-                : "Easy";
+                : "Unknown";
             catalogEntry = {
               platform: "leetcode",
               problemId: slug,
@@ -202,7 +202,7 @@ export async function syncLeetCodeMembers(
             catalogAdditions++;
           } catch (err) {
             warnings.push(
-              `LC metadata lookup failed for ${slug} (defaulting difficulty to Easy until next sync): ${
+              `LC metadata lookup failed for ${slug} (difficulty will be refreshed on a later sync): ${
                 err instanceof Error ? err.message : String(err)
               }`
             );
@@ -212,7 +212,7 @@ export async function syncLeetCodeMembers(
               title: item.title || slug,
               url,
               rating: null,
-              difficulty: "Easy",
+              difficulty: "Unknown",
             };
           }
         }
@@ -232,13 +232,16 @@ export async function syncLeetCodeMembers(
           store.submissions[problemKey] = entry;
           capturedNewForUser++;
           newSubmissionsCount++;
-        } else if (timestampMs < prev.timestamp) {
+        } else {
+          // Refresh cached metadata even when the earliest solve timestamp is unchanged.
+          // A prior metadata request may have failed and left this solve as Unknown;
+          // keeping the catalog's current difficulty here also lets XP recompute correctly.
           store.submissions[problemKey] = {
             ...prev,
             title: catalogEntry.title,
             difficulty: catalogEntry.difficulty,
-            timestamp: timestampMs,
-            istDate: toIstDateString(timestampMs),
+            timestamp: Math.min(timestampMs, prev.timestamp),
+            istDate: toIstDateString(Math.min(timestampMs, prev.timestamp)),
           };
         }
       }
