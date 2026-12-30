@@ -34,6 +34,35 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
   const [profileId, setProfileId] = useState<string | null>(null);
   const [personalProfile, setPersonalProfile] = useState<import("@/lib/types").ComputedMember | null>(null);
   const [profileReady, setProfileReady] = useState(false);
+  const [soundOn, setSoundOn] = useState(false);
+
+  useEffect(() => {
+    setSoundOn(window.localStorage.getItem("cp-ui-sound") === "on");
+  }, []);
+
+  useEffect(() => {
+    if (!soundOn) return;
+    const playTap = () => {
+      const AudioContextClass = window.AudioContext ?? (window as typeof window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      if (!AudioContextClass) return;
+      const context = new AudioContextClass();
+      const oscillator = context.createOscillator();
+      const gain = context.createGain();
+      oscillator.type = "sine";
+      oscillator.frequency.setValueAtTime(620, context.currentTime);
+      oscillator.frequency.exponentialRampToValueAtTime(880, context.currentTime + 0.045);
+      gain.gain.setValueAtTime(0.0001, context.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.018, context.currentTime + 0.008);
+      gain.gain.exponentialRampToValueAtTime(0.0001, context.currentTime + 0.075);
+      oscillator.connect(gain);
+      gain.connect(context.destination);
+      oscillator.start();
+      oscillator.stop(context.currentTime + 0.08);
+      oscillator.onended = () => void context.close();
+    };
+    document.addEventListener("click", playTap, true);
+    return () => document.removeEventListener("click", playTap, true);
+  }, [soundOn]);
 
   useEffect(() => {
     setProfileId(window.localStorage.getItem("cp-leaderboard-profile-id"));
@@ -88,7 +117,7 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
   );
 
   return (
-    <div className="min-h-screen bg-[#f7f8fa] text-slate-900">
+    <div className="app-backdrop text-slate-900">
       <Header
         istDate={data.istDate}
         syncStatus={data.syncStatus}
@@ -99,32 +128,38 @@ export function DashboardClient({ initialData, initialBackend }: DashboardClient
         onOpenProfile={() => setPersonalLoginOpen(true)}
         onOpenRules={() => setRulesOpen(true)}
         onOpenDigest={() => setDigestOpen(true)}
+        soundOn={soundOn}
+        onToggleSound={() => setSoundOn((enabled) => {
+          window.localStorage.setItem("cp-ui-sound", enabled ? "off" : "on");
+          return !enabled;
+        })}
       />
 
       <main className="mx-auto max-w-6xl px-5 py-9 sm:px-8 sm:py-12">
-        <section className="grid gap-8 rounded-3xl border border-slate-200 bg-[#eef2f7] p-6 sm:p-9 md:grid-cols-[1.15fr_.85fr] md:items-end">
+        <section className="hero-stage grid gap-8 rounded-[2rem] border border-white/80 p-6 sm:p-9 md:grid-cols-[1.15fr_.85fr] md:items-end">
+          <span aria-hidden="true" className="hero-orb" />
           <div>
-            <p className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[.16em] text-slate-600"><span className="h-2 w-2 rounded-sm bg-signal" /> Community leaderboard <span className="font-mono text-slate-400">/ WEEKLY</span></p>
-            <h2 className="mt-4 max-w-2xl font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
-              Good work adds up.
+            <p className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[.16em] text-slate-600"><span className="eyebrow-dot h-2 w-2 rounded-full bg-signal" /> Community leaderboard <span className="font-mono text-slate-400">/ WEEKLY</span></p>
+            <h2 className="mt-5 max-w-2xl font-display text-4xl font-semibold leading-[1.04] tracking-[-.045em] sm:text-6xl">
+              Good work <span className="bg-gradient-to-r from-blue-800 via-indigo-700 to-teal-600 bg-clip-text text-transparent">adds up.</span>
             </h2>
             <p className="mt-3 max-w-lg text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
               A shared record of the problems we solve, the streaks we build, and the progress we make together.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <button onClick={() => setPersonalLoginOpen(true)} className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-slate-700">
+              <button onClick={() => setPersonalLoginOpen(true)} className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-slate-900/15 hover:-translate-y-0.5 hover:bg-slate-700">
                 <LogIn className="h-4 w-4" /> Personal login
               </button>
-              <Link href="/leaderboard" className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-800 hover:bg-slate-50">
+              <Link href="/leaderboard" className="inline-flex items-center gap-2 rounded-xl border border-slate-200/90 bg-white/80 px-4 py-3 text-sm font-semibold text-slate-800 shadow-sm hover:-translate-y-0.5 hover:bg-white">
                 View leaderboard <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>
 
-          <div className="grid grid-cols-3 border-t border-slate-300/80 pt-5 md:border-l md:border-t-0 md:pl-7 md:pt-0">
-            <div className="pr-2"><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Members</p><p className="mt-2 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">{data.summary.totalMembers}</p></div>
-            <div className="border-l border-slate-300/80 px-3"><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Active today</p><p className="mt-2 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">{data.summary.activeTodayCount}</p></div>
-            <div className="border-l border-slate-300/80 pl-3"><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">XP this week</p><p className="mt-2 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">{data.summary.totalXpWeek}</p></div>
+          <div className="surface-card grid grid-cols-3 rounded-2xl p-4 sm:p-5">
+            <div className="pr-2"><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Members</p><p className="stat-glow mt-2 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">{data.summary.totalMembers}</p></div>
+            <div className="border-l border-slate-200 px-3"><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Active today</p><p className="stat-glow mt-2 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">{data.summary.activeTodayCount}</p></div>
+            <div className="border-l border-slate-200 pl-3"><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">XP this week</p><p className="stat-glow mt-2 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">{data.summary.totalXpWeek}</p></div>
           </div>
         </section>
 

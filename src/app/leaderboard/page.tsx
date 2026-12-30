@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 
 export default async function LeaderboardPage() {
   const { leaderboard, backend } = await loadLiveLeaderboard();
-  return <div className="min-h-screen bg-[#f7f8fa] text-slate-900">
+  return <div className="app-backdrop text-slate-900">
     <SectionHeader data={leaderboard} backend={backend} />
     <main className="mx-auto max-w-6xl px-5 py-9 sm:px-8 sm:py-12">
       <Link href="/" className="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-slate-900"><ArrowLeft className="h-4 w-4" /> Overview</Link>
