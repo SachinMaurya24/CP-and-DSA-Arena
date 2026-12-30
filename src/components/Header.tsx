@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { AudioLines, AudioOff, LogIn, RefreshCw, Terminal, UserPlus } from "lucide-react";
+import { AudioLines, LogIn, RefreshCw, Terminal, UserPlus, VolumeX } from "lucide-react";
 import type { BackendInfo } from "@/lib/backend/storage";
 import type { SyncStatus } from "@/lib/types";
 
@@ -37,7 +37,7 @@ export function Header({ istDate, syncStatus, syncing, onSyncNow, onOpenJoin, on
         </nav>
         <div className="ml-auto flex items-center gap-3">
           <span className="hidden items-center gap-1.5 text-xs text-slate-500 md:inline-flex"><span className={`h-1.5 w-1.5 rounded-full ${statusColor}`} />{statusText} · {istDate} IST</span>
-          {onToggleSound && <button type="button" onClick={onToggleSound} aria-label={soundOn ? "Turn UI sounds off" : "Turn UI sounds on"} aria-pressed={soundOn} title={soundOn ? "UI sounds on" : "UI sounds off"} className={`rounded-lg p-2 transition-colors ${soundOn ? "bg-blue-50 text-signal" : "text-slate-500 hover:bg-slate-100 hover:text-slate-900"}`}>{soundOn ? <AudioLines className="h-4 w-4" /> : <AudioOff className="h-4 w-4" />}</button>}
+          {onToggleSound && <button type="button" onClick={onToggleSound} aria-label={soundOn ? "Turn UI sounds off" : "Turn UI sounds on"} aria-pressed={soundOn} title={soundOn ? "UI sounds on" : "UI sounds off"} className={`rounded-lg p-2 transition-colors ${soundOn ? "bg-blue-50 text-signal" : "text-slate-500 hover:bg-slate-100 hover:text-slate-900"}`}>{soundOn ? <AudioLines className="h-4 w-4" /> : <VolumeX className="h-4 w-4" />}</button>}
           <button type="button" onClick={onSyncNow} disabled={syncing} aria-label="Refresh stats" title="Refresh stats" className="rounded-md p-2 text-slate-500 hover:bg-slate-100 hover:text-slate-900 disabled:opacity-50"><RefreshCw className={`h-4 w-4 ${syncing ? "animate-spin" : ""}`} /></button>
           {onOpenProfile && <button type="button" onClick={onOpenProfile} className="inline-flex items-center gap-1.5 rounded-md border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50"><LogIn className="h-3.5 w-3.5" /><span>Personal login</span></button>}
           <button type="button" onClick={onOpenJoin} className="inline-flex items-center gap-1.5 rounded-md bg-slate-900 px-3 py-2 text-xs font-medium text-white hover:bg-slate-700"><UserPlus className="h-3.5 w-3.5" /><span>Join</span></button>
