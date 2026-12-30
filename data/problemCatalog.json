@@ -3542,5 +3542,13 @@
     "url": "https://codeforces.com/problemset/problem/2301/A",
     "rating": 800,
     "difficulty": "800"
+  },
+  "codeforces:1791D": {
+    "platform": "codeforces",
+    "problemId": "1791D",
+    "title": "Distinct Split",
+    "url": "https://codeforces.com/problemset/problem/1791/D",
+    "rating": 1000,
+    "difficulty": "1000"
   }
 }

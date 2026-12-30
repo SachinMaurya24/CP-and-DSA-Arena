@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T01:45:28.538Z",
+  "generatedAt": "2026-12-30T10:13:58.489Z",
   "istDate": "2026-12-30",
   "weekStart": "2026-12-28",
   "syncStatus": {
-    "lastSuccessfulSync": "2026-12-30T01:45:28.538Z",
+    "lastSuccessfulSync": "2026-12-30T10:13:58.489Z",
     "status": "ok",
     "cfApiOk": true,
     "lcApiOk": true,
@@ -34,28 +34,30 @@
   },
   "summary": {
     "totalMembers": 1,
-    "activeTodayCount": 0,
-    "activeTodayNames": [],
+    "activeTodayCount": 1,
+    "activeTodayNames": [
+      "Sachin Maurya"
+    ],
     "activeThisWeekCount": 1,
     "weeklyParticipationPct": 100,
-    "totalSolvedAllTime": 443,
-    "totalXpToday": 0,
-    "totalXpWeek": 8
+    "totalSolvedAllTime": 444,
+    "totalXpToday": 1,
+    "totalXpWeek": 9
   },
   "awards": {
     "weeklyMvp": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 8,
-      "label": "8 XP",
-      "subtitle": "3 solved this week"
+      "value": 9,
+      "label": "9 XP",
+      "subtitle": "4 solved this week"
     },
     "biggestClimber": null,
     "ironStreak": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 3,
-      "label": "3d streak",
+      "value": 4,
+      "label": "4d streak",
       "subtitle": "Longest: 47d"
     },
     "personalBest": {
@@ -68,9 +70,9 @@
     "consistencyAward": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 2,
-      "label": "2/7 days",
-      "subtitle": "8 XP earned"
+      "value": 3,
+      "label": "3/7 days",
+      "subtitle": "9 XP earned"
     },
     "comebackAward": null
   },
@@ -89,15 +91,15 @@
       "lcMediumSolved": null,
       "lcHardSolved": null,
       "xp": {
-        "today": 0,
-        "week": 8,
+        "today": 1,
+        "week": 9,
         "prevWeek": 38,
-        "month": 192.5,
-        "allTime": 1163.5,
-        "cfToday": 0,
-        "cfWeek": 8,
-        "cfMonth": 192.5,
-        "cfAllTime": 1163.5,
+        "month": 193.5,
+        "allTime": 1164.5,
+        "cfToday": 1,
+        "cfWeek": 9,
+        "cfMonth": 193.5,
+        "cfAllTime": 1164.5,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -108,15 +110,15 @@
         "diminishingReducedToday": false
       },
       "solved": {
-        "today": 0,
-        "week": 3,
+        "today": 1,
+        "week": 4,
         "prevWeek": 14,
-        "month": 52,
-        "allTime": 443,
-        "cfToday": 0,
-        "cfWeek": 3,
-        "cfMonth": 52,
-        "cfAllTime": 443,
+        "month": 53,
+        "allTime": 444,
+        "cfToday": 1,
+        "cfWeek": 4,
+        "cfMonth": 53,
+        "cfAllTime": 444,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -124,7 +126,7 @@
       },
       "difficultyBreakdown": {
         "cf": {
-          "le1000": 265,
+          "le1000": 266,
           "r1100_1300": 111,
           "r1400_1500": 37,
           "r1600_1800": 25,
@@ -138,12 +140,12 @@
       },
       "personalBestWeeklyXp": 80.5,
       "isNewPersonalBest": false,
-      "activeDaysThisWeek": 2,
+      "activeDaysThisWeek": 3,
       "contestsParticipated": 27,
       "streak": {
-        "current": 3,
+        "current": 4,
         "longest": 47,
-        "activeToday": false
+        "activeToday": true
       },
       "activityCalendar": [
         {
@@ -1348,8 +1350,8 @@
         },
         {
           "date": "2026-12-30",
-          "count": 0,
-          "xp": 0
+          "count": 1,
+          "xp": 1
         }
       ],
       "milestones": [
@@ -1364,6 +1366,25 @@
         "1400+ CF Crusher"
       ],
       "recentSubmissions": [
+        {
+          "problemKey": "codeforces:1791D",
+          "platform": "codeforces",
+          "problemId": "1791D",
+          "title": "Distinct Split",
+          "url": "https://codeforces.com/problemset/problem/1791/D",
+          "rating": 1000,
+          "difficulty": "1000",
+          "timestamp": 1798624396000,
+          "istDate": "2026-12-30",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
         {
           "problemKey": "codeforces:2301B",
           "platform": "codeforces",
@@ -1620,25 +1641,6 @@
           "rating": 800,
           "difficulty": "800",
           "timestamp": 1797952585000,
-          "istDate": "2026-12-22",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:2304C",
-          "platform": "codeforces",
-          "problemId": "2304C",
-          "title": "Minimum Difference",
-          "url": "https://codeforces.com/problemset/problem/2304/C",
-          "rating": 900,
-          "difficulty": "900",
-          "timestamp": 1797951566000,
           "istDate": "2026-12-22",
           "baseXp": 1,
           "effectiveXp": 1,

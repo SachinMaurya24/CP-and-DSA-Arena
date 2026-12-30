@@ -5316,6 +5316,18 @@
         "istDate": "2026-12-29",
         "participantType": "CONTESTANT",
         "contestId": 2301
+      },
+      "codeforces:1791D": {
+        "platform": "codeforces",
+        "problemId": "1791D",
+        "title": "Distinct Split",
+        "url": "https://codeforces.com/problemset/problem/1791/D",
+        "rating": 1000,
+        "difficulty": "1000",
+        "timestamp": 1798624396000,
+        "istDate": "2026-12-30",
+        "participantType": "PRACTICE",
+        "contestId": 1791
       }
     },
     "contests": {
