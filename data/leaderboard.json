@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T01:29:08.953Z",
+  "generatedAt": "2026-12-31T10:06:45.359Z",
   "istDate": "2026-12-31",
   "weekStart": "2026-12-28",
   "syncStatus": {
-    "lastSuccessfulSync": "2026-12-31T01:29:08.953Z",
+    "lastSuccessfulSync": "2026-12-31T10:06:45.359Z",
     "status": "ok",
     "cfApiOk": true,
     "lcApiOk": true,
@@ -34,28 +34,30 @@
   },
   "summary": {
     "totalMembers": 1,
-    "activeTodayCount": 0,
-    "activeTodayNames": [],
+    "activeTodayCount": 1,
+    "activeTodayNames": [
+      "Sachin Maurya"
+    ],
     "activeThisWeekCount": 1,
     "weeklyParticipationPct": 100,
-    "totalSolvedAllTime": 445,
-    "totalXpToday": 0,
-    "totalXpWeek": 10
+    "totalSolvedAllTime": 447,
+    "totalXpToday": 2,
+    "totalXpWeek": 12
   },
   "awards": {
     "weeklyMvp": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 10,
-      "label": "10 XP",
-      "subtitle": "5 solved this week"
+      "value": 12,
+      "label": "12 XP",
+      "subtitle": "7 solved this week"
     },
     "biggestClimber": null,
     "ironStreak": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 4,
-      "label": "4d streak",
+      "value": 5,
+      "label": "5d streak",
       "subtitle": "Longest: 47d"
     },
     "personalBest": {
@@ -68,9 +70,9 @@
     "consistencyAward": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 3,
-      "label": "3/7 days",
-      "subtitle": "10 XP earned"
+      "value": 4,
+      "label": "4/7 days",
+      "subtitle": "12 XP earned"
     },
     "comebackAward": null
   },
@@ -89,15 +91,15 @@
       "lcMediumSolved": null,
       "lcHardSolved": null,
       "xp": {
-        "today": 0,
-        "week": 10,
+        "today": 2,
+        "week": 12,
         "prevWeek": 38,
-        "month": 194.5,
-        "allTime": 1165.5,
-        "cfToday": 0,
-        "cfWeek": 10,
-        "cfMonth": 194.5,
-        "cfAllTime": 1165.5,
+        "month": 196.5,
+        "allTime": 1167.5,
+        "cfToday": 2,
+        "cfWeek": 12,
+        "cfMonth": 196.5,
+        "cfAllTime": 1167.5,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -108,15 +110,15 @@
         "diminishingReducedToday": false
       },
       "solved": {
-        "today": 0,
-        "week": 5,
+        "today": 2,
+        "week": 7,
         "prevWeek": 14,
-        "month": 54,
-        "allTime": 445,
-        "cfToday": 0,
-        "cfWeek": 5,
-        "cfMonth": 54,
-        "cfAllTime": 445,
+        "month": 56,
+        "allTime": 447,
+        "cfToday": 2,
+        "cfWeek": 7,
+        "cfMonth": 56,
+        "cfAllTime": 447,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -124,7 +126,7 @@
       },
       "difficultyBreakdown": {
         "cf": {
-          "le1000": 267,
+          "le1000": 269,
           "r1100_1300": 111,
           "r1400_1500": 37,
           "r1600_1800": 25,
@@ -138,12 +140,12 @@
       },
       "personalBestWeeklyXp": 80.5,
       "isNewPersonalBest": false,
-      "activeDaysThisWeek": 3,
+      "activeDaysThisWeek": 4,
       "contestsParticipated": 27,
       "streak": {
-        "current": 4,
+        "current": 5,
         "longest": 47,
-        "activeToday": false
+        "activeToday": true
       },
       "activityCalendar": [
         {
@@ -1353,8 +1355,8 @@
         },
         {
           "date": "2026-12-31",
-          "count": 0,
-          "xp": 0
+          "count": 2,
+          "xp": 2
         }
       ],
       "milestones": [
@@ -1369,6 +1371,44 @@
         "1400+ CF Crusher"
       ],
       "recentSubmissions": [
+        {
+          "problemKey": "codeforces:106930I",
+          "platform": "codeforces",
+          "problemId": "106930I",
+          "title": "Imitation Game",
+          "url": "https://codeforces.com/gym/106930/problem/I",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1798701215000,
+          "istDate": "2026-12-31",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:106930B",
+          "platform": "codeforces",
+          "problemId": "106930B",
+          "title": "Balloon Volunteers",
+          "url": "https://codeforces.com/gym/106930/problem/B",
+          "rating": null,
+          "difficulty": "Unrated",
+          "timestamp": 1798690652000,
+          "istDate": "2026-12-31",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
         {
           "problemKey": "codeforces:1560A",
           "platform": "codeforces",
@@ -1611,44 +1651,6 @@
           "effectiveXp": 1,
           "bonusXp": 0,
           "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:1230A",
-          "platform": "codeforces",
-          "problemId": "1230A",
-          "title": "Dawid and Bags of Candies",
-          "url": "https://codeforces.com/problemset/problem/1230/A",
-          "rating": 800,
-          "difficulty": "800",
-          "timestamp": 1798115242000,
-          "istDate": "2026-12-24",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:27B",
-          "platform": "codeforces",
-          "problemId": "27B",
-          "title": "Tournament",
-          "url": "https://codeforces.com/problemset/problem/27/B",
-          "rating": 1300,
-          "difficulty": "1300",
-          "timestamp": 1798045481000,
-          "istDate": "2026-12-23",
-          "baseXp": 3,
-          "effectiveXp": 3,
-          "bonusXp": 0,
-          "xpEarned": 3,
           "isDiminished": false,
           "isPotd": false,
           "isUpsolve": false,

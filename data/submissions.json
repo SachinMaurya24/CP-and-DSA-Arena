@@ -5340,6 +5340,30 @@
         "istDate": "2026-12-30",
         "participantType": "PRACTICE",
         "contestId": 1560
+      },
+      "codeforces:106930I": {
+        "platform": "codeforces",
+        "problemId": "106930I",
+        "title": "Imitation Game",
+        "url": "https://codeforces.com/gym/106930/problem/I",
+        "rating": null,
+        "difficulty": "Unrated",
+        "timestamp": 1798701215000,
+        "istDate": "2026-12-31",
+        "participantType": "PRACTICE",
+        "contestId": 106930
+      },
+      "codeforces:106930B": {
+        "platform": "codeforces",
+        "problemId": "106930B",
+        "title": "Balloon Volunteers",
+        "url": "https://codeforces.com/gym/106930/problem/B",
+        "rating": null,
+        "difficulty": "Unrated",
+        "timestamp": 1798690652000,
+        "istDate": "2026-12-31",
+        "participantType": "PRACTICE",
+        "contestId": 106930
       }
     },
     "contests": {

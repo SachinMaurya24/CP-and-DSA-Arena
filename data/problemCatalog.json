@@ -3558,5 +3558,21 @@
     "url": "https://codeforces.com/problemset/problem/1560/A",
     "rating": 800,
     "difficulty": "800"
+  },
+  "codeforces:106930I": {
+    "platform": "codeforces",
+    "problemId": "106930I",
+    "title": "Imitation Game",
+    "url": "https://codeforces.com/gym/106930/problem/I",
+    "rating": null,
+    "difficulty": "Unrated"
+  },
+  "codeforces:106930B": {
+    "platform": "codeforces",
+    "problemId": "106930B",
+    "title": "Balloon Volunteers",
+    "url": "https://codeforces.com/gym/106930/problem/B",
+    "rating": null,
+    "difficulty": "Unrated"
   }
 }
