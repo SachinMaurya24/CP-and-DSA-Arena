@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T22:16:38.313Z",
+  "generatedAt": "2026-12-31T01:29:08.953Z",
   "istDate": "2026-12-31",
   "weekStart": "2026-12-28",
   "syncStatus": {
-    "lastSuccessfulSync": "2026-12-30T22:16:38.313Z",
+    "lastSuccessfulSync": "2026-12-31T01:29:08.953Z",
     "status": "ok",
     "cfApiOk": true,
     "lcApiOk": true,
