@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "beginner": {
-    "title": "Twin Permutations",
+    "title": "Make Equal",
     "platform": "codeforces",
-    "problemId": "1831A",
-    "url": "https://codeforces.com/problemset/problem/1831/A",
+    "problemId": "1931B",
+    "url": "https://codeforces.com/problemset/problem/1931/B",
     "difficulty": "800"
   },
   "challenge": {

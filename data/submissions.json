@@ -5364,6 +5364,90 @@
         "istDate": "2026-12-31",
         "participantType": "PRACTICE",
         "contestId": 106930
+      },
+      "codeforces:1385A": {
+        "platform": "codeforces",
+        "problemId": "1385A",
+        "title": "Three Pairwise Maximums",
+        "url": "https://codeforces.com/problemset/problem/1385/A",
+        "rating": 800,
+        "difficulty": "800",
+        "timestamp": 1798736742000,
+        "istDate": "2026-12-31",
+        "participantType": "PRACTICE",
+        "contestId": 1385
+      },
+      "codeforces:1077A": {
+        "platform": "codeforces",
+        "problemId": "1077A",
+        "title": "Frog Jumping",
+        "url": "https://codeforces.com/problemset/problem/1077/A",
+        "rating": 800,
+        "difficulty": "800",
+        "timestamp": 1798736001000,
+        "istDate": "2026-12-31",
+        "participantType": "PRACTICE",
+        "contestId": 1077
+      },
+      "codeforces:1315C": {
+        "platform": "codeforces",
+        "problemId": "1315C",
+        "title": "Restoring Permutation",
+        "url": "https://codeforces.com/problemset/problem/1315/C",
+        "rating": 1200,
+        "difficulty": "1200",
+        "timestamp": 1798735404000,
+        "istDate": "2026-12-31",
+        "participantType": "PRACTICE",
+        "contestId": 1315
+      },
+      "codeforces:2043B": {
+        "platform": "codeforces",
+        "problemId": "2043B",
+        "title": "Digits",
+        "url": "https://codeforces.com/problemset/problem/2043/B",
+        "rating": 1100,
+        "difficulty": "1100",
+        "timestamp": 1798726114000,
+        "istDate": "2026-12-31",
+        "participantType": "PRACTICE",
+        "contestId": 2043
+      },
+      "codeforces:2050B": {
+        "platform": "codeforces",
+        "problemId": "2050B",
+        "title": "Transfusion",
+        "url": "https://codeforces.com/problemset/problem/2050/B",
+        "rating": 1100,
+        "difficulty": "1100",
+        "timestamp": 1798724686000,
+        "istDate": "2026-12-31",
+        "participantType": "PRACTICE",
+        "contestId": 2050
+      },
+      "codeforces:1618C": {
+        "platform": "codeforces",
+        "problemId": "1618C",
+        "title": "Paint the Array",
+        "url": "https://codeforces.com/problemset/problem/1618/C",
+        "rating": 1100,
+        "difficulty": "1100",
+        "timestamp": 1798721883000,
+        "istDate": "2026-12-31",
+        "participantType": "PRACTICE",
+        "contestId": 1618
+      },
+      "codeforces:797A": {
+        "platform": "codeforces",
+        "problemId": "797A",
+        "title": "k-Factorization",
+        "url": "https://codeforces.com/problemset/problem/797/A",
+        "rating": 1100,
+        "difficulty": "1100",
+        "timestamp": 1798718404000,
+        "istDate": "2026-12-31",
+        "participantType": "PRACTICE",
+        "contestId": 797
       }
     },
     "contests": {

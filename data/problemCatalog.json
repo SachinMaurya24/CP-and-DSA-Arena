@@ -3574,5 +3574,61 @@
     "url": "https://codeforces.com/gym/106930/problem/B",
     "rating": null,
     "difficulty": "Unrated"
+  },
+  "codeforces:1385A": {
+    "platform": "codeforces",
+    "problemId": "1385A",
+    "title": "Three Pairwise Maximums",
+    "url": "https://codeforces.com/problemset/problem/1385/A",
+    "rating": 800,
+    "difficulty": "800"
+  },
+  "codeforces:1077A": {
+    "platform": "codeforces",
+    "problemId": "1077A",
+    "title": "Frog Jumping",
+    "url": "https://codeforces.com/problemset/problem/1077/A",
+    "rating": 800,
+    "difficulty": "800"
+  },
+  "codeforces:1315C": {
+    "platform": "codeforces",
+    "problemId": "1315C",
+    "title": "Restoring Permutation",
+    "url": "https://codeforces.com/problemset/problem/1315/C",
+    "rating": 1200,
+    "difficulty": "1200"
+  },
+  "codeforces:2043B": {
+    "platform": "codeforces",
+    "problemId": "2043B",
+    "title": "Digits",
+    "url": "https://codeforces.com/problemset/problem/2043/B",
+    "rating": 1100,
+    "difficulty": "1100"
+  },
+  "codeforces:2050B": {
+    "platform": "codeforces",
+    "problemId": "2050B",
+    "title": "Transfusion",
+    "url": "https://codeforces.com/problemset/problem/2050/B",
+    "rating": 1100,
+    "difficulty": "1100"
+  },
+  "codeforces:1618C": {
+    "platform": "codeforces",
+    "problemId": "1618C",
+    "title": "Paint the Array",
+    "url": "https://codeforces.com/problemset/problem/1618/C",
+    "rating": 1100,
+    "difficulty": "1100"
+  },
+  "codeforces:797A": {
+    "platform": "codeforces",
+    "problemId": "797A",
+    "title": "k-Factorization",
+    "url": "https://codeforces.com/problemset/problem/797/A",
+    "rating": 1100,
+    "difficulty": "1100"
   }
 }
