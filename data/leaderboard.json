@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T01:47:15.901Z",
+  "generatedAt": "2027-01-01T10:37:11.615Z",
   "istDate": "2027-01-01",
   "weekStart": "2026-12-28",
   "syncStatus": {
-    "lastSuccessfulSync": "2027-01-01T01:47:15.901Z",
+    "lastSuccessfulSync": "2027-01-01T10:37:11.615Z",
     "status": "ok",
     "cfApiOk": true,
     "lcApiOk": true,
@@ -34,28 +34,30 @@
   },
   "summary": {
     "totalMembers": 1,
-    "activeTodayCount": 0,
-    "activeTodayNames": [],
+    "activeTodayCount": 1,
+    "activeTodayNames": [
+      "Sachin Maurya"
+    ],
     "activeThisWeekCount": 1,
     "weeklyParticipationPct": 100,
-    "totalSolvedAllTime": 454,
-    "totalXpToday": 0,
-    "totalXpWeek": 29
+    "totalSolvedAllTime": 456,
+    "totalXpToday": 6,
+    "totalXpWeek": 35
   },
   "awards": {
     "weeklyMvp": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 29,
-      "label": "29 XP",
-      "subtitle": "14 solved this week"
+      "value": 35,
+      "label": "35 XP",
+      "subtitle": "16 solved this week"
     },
     "biggestClimber": null,
     "ironStreak": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 5,
-      "label": "5d streak",
+      "value": 6,
+      "label": "6d streak",
       "subtitle": "Longest: 47d"
     },
     "personalBest": {
@@ -68,9 +70,9 @@
     "consistencyAward": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 4,
-      "label": "4/7 days",
-      "subtitle": "29 XP earned"
+      "value": 5,
+      "label": "5/7 days",
+      "subtitle": "35 XP earned"
     },
     "comebackAward": null
   },
@@ -89,15 +91,15 @@
       "lcMediumSolved": null,
       "lcHardSolved": null,
       "xp": {
-        "today": 0,
-        "week": 29,
+        "today": 6,
+        "week": 35,
         "prevWeek": 38,
-        "month": 0,
-        "allTime": 1184.5,
-        "cfToday": 0,
-        "cfWeek": 29,
-        "cfMonth": 0,
-        "cfAllTime": 1184.5,
+        "month": 6,
+        "allTime": 1190.5,
+        "cfToday": 6,
+        "cfWeek": 35,
+        "cfMonth": 6,
+        "cfAllTime": 1190.5,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -108,15 +110,15 @@
         "diminishingReducedToday": false
       },
       "solved": {
-        "today": 0,
-        "week": 14,
+        "today": 2,
+        "week": 16,
         "prevWeek": 14,
-        "month": 0,
-        "allTime": 454,
-        "cfToday": 0,
-        "cfWeek": 14,
-        "cfMonth": 0,
-        "cfAllTime": 454,
+        "month": 2,
+        "allTime": 456,
+        "cfToday": 2,
+        "cfWeek": 16,
+        "cfMonth": 2,
+        "cfAllTime": 456,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -125,7 +127,7 @@
       "difficultyBreakdown": {
         "cf": {
           "le1000": 271,
-          "r1100_1300": 116,
+          "r1100_1300": 118,
           "r1400_1500": 37,
           "r1600_1800": 25,
           "r1900Plus": 5
@@ -138,12 +140,12 @@
       },
       "personalBestWeeklyXp": 80.5,
       "isNewPersonalBest": false,
-      "activeDaysThisWeek": 4,
+      "activeDaysThisWeek": 5,
       "contestsParticipated": 27,
       "streak": {
-        "current": 5,
+        "current": 6,
         "longest": 47,
-        "activeToday": false
+        "activeToday": true
       },
       "activityCalendar": [
         {
@@ -1358,8 +1360,8 @@
         },
         {
           "date": "2027-01-01",
-          "count": 0,
-          "xp": 0
+          "count": 2,
+          "xp": 6
         }
       ],
       "milestones": [
@@ -1371,9 +1373,48 @@
         "14-Day Unstoppable",
         "Contest Fighter",
         "10+ Contests",
-        "1400+ CF Crusher"
+        "1400+ CF Crusher",
+        "5+ Active Days/Wk"
       ],
       "recentSubmissions": [
+        {
+          "problemKey": "codeforces:1736B",
+          "platform": "codeforces",
+          "problemId": "1736B",
+          "title": "Playing with GCD",
+          "url": "https://codeforces.com/problemset/problem/1736/B",
+          "rating": 1200,
+          "difficulty": "1200",
+          "timestamp": 1798782235000,
+          "istDate": "2027-01-01",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:1076B",
+          "platform": "codeforces",
+          "problemId": "1076B",
+          "title": "Divisor Subtraction",
+          "url": "https://codeforces.com/problemset/problem/1076/B",
+          "rating": 1200,
+          "difficulty": "1200",
+          "timestamp": 1798772867000,
+          "istDate": "2027-01-01",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
         {
           "problemKey": "codeforces:1385A",
           "platform": "codeforces",
@@ -1612,44 +1653,6 @@
           "difficulty": "800",
           "timestamp": 1798555466000,
           "istDate": "2026-12-29",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:1900A",
-          "platform": "codeforces",
-          "problemId": "1900A",
-          "title": "Cover in Water",
-          "url": "https://codeforces.com/problemset/problem/1900/A",
-          "rating": 800,
-          "difficulty": "800",
-          "timestamp": 1798467060000,
-          "istDate": "2026-12-28",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:959A",
-          "platform": "codeforces",
-          "problemId": "959A",
-          "title": "Mahmoud and Ehab and the even-odd game",
-          "url": "https://codeforces.com/problemset/problem/959/A",
-          "rating": 800,
-          "difficulty": "800",
-          "timestamp": 1798384284000,
-          "istDate": "2026-12-27",
           "baseXp": 1,
           "effectiveXp": 1,
           "bonusXp": 0,

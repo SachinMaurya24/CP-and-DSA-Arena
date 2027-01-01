@@ -5448,6 +5448,30 @@
         "istDate": "2026-12-31",
         "participantType": "PRACTICE",
         "contestId": 797
+      },
+      "codeforces:1736B": {
+        "platform": "codeforces",
+        "problemId": "1736B",
+        "title": "Playing with GCD",
+        "url": "https://codeforces.com/problemset/problem/1736/B",
+        "rating": 1200,
+        "difficulty": "1200",
+        "timestamp": 1798782235000,
+        "istDate": "2027-01-01",
+        "participantType": "PRACTICE",
+        "contestId": 1736
+      },
+      "codeforces:1076B": {
+        "platform": "codeforces",
+        "problemId": "1076B",
+        "title": "Divisor Subtraction",
+        "url": "https://codeforces.com/problemset/problem/1076/B",
+        "rating": 1200,
+        "difficulty": "1200",
+        "timestamp": 1798772867000,
+        "istDate": "2027-01-01",
+        "participantType": "PRACTICE",
+        "contestId": 1076
       }
     },
     "contests": {
