@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T10:37:11.615Z",
-  "istDate": "2027-01-01",
+  "generatedAt": "2027-01-01T19:23:04.941Z",
+  "istDate": "2027-01-02",
   "weekStart": "2026-12-28",
   "syncStatus": {
-    "lastSuccessfulSync": "2027-01-01T10:37:11.615Z",
+    "lastSuccessfulSync": "2027-01-01T19:23:04.941Z",
     "status": "ok",
     "cfApiOk": true,
     "lcApiOk": true,
@@ -12,13 +12,13 @@
     "lcErrors": []
   },
   "potd": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "beginner": {
-      "title": "Make Equal",
+      "title": "Margarite and the best present",
       "platform": "codeforces",
-      "problemId": "1931B",
-      "url": "https://codeforces.com/problemset/problem/1931/B",
-      "difficulty": "800"
+      "problemId": "1080B",
+      "url": "https://codeforces.com/problemset/problem/1080/B",
+      "difficulty": "900"
     },
     "challenge": {
       "title": "Two Sum",
@@ -34,14 +34,12 @@
   },
   "summary": {
     "totalMembers": 1,
-    "activeTodayCount": 1,
-    "activeTodayNames": [
-      "Sachin Maurya"
-    ],
+    "activeTodayCount": 0,
+    "activeTodayNames": [],
     "activeThisWeekCount": 1,
     "weeklyParticipationPct": 100,
     "totalSolvedAllTime": 456,
-    "totalXpToday": 6,
+    "totalXpToday": 0,
     "totalXpWeek": 35
   },
   "awards": {
@@ -91,12 +89,12 @@
       "lcMediumSolved": null,
       "lcHardSolved": null,
       "xp": {
-        "today": 6,
+        "today": 0,
         "week": 35,
         "prevWeek": 38,
         "month": 6,
         "allTime": 1190.5,
-        "cfToday": 6,
+        "cfToday": 0,
         "cfWeek": 35,
         "cfMonth": 6,
         "cfAllTime": 1190.5,
@@ -110,12 +108,12 @@
         "diminishingReducedToday": false
       },
       "solved": {
-        "today": 2,
+        "today": 0,
         "week": 16,
         "prevWeek": 14,
         "month": 2,
         "allTime": 456,
-        "cfToday": 2,
+        "cfToday": 0,
         "cfWeek": 16,
         "cfMonth": 2,
         "cfAllTime": 456,
@@ -145,7 +143,7 @@
       "streak": {
         "current": 6,
         "longest": 47,
-        "activeToday": true
+        "activeToday": false
       },
       "activityCalendar": [
         {
@@ -1362,6 +1360,11 @@
           "date": "2027-01-01",
           "count": 2,
           "xp": 6
+        },
+        {
+          "date": "2027-01-02",
+          "count": 0,
+          "xp": 0
         }
       ],
       "milestones": [

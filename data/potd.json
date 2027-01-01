@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "beginner": {
-    "title": "Make Equal",
+    "title": "Margarite and the best present",
     "platform": "codeforces",
-    "problemId": "1931B",
-    "url": "https://codeforces.com/problemset/problem/1931/B",
-    "difficulty": "800"
+    "problemId": "1080B",
+    "url": "https://codeforces.com/problemset/problem/1080/B",
+    "difficulty": "900"
   },
   "challenge": {
     "title": "Two Sum",
