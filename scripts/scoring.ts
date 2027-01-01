@@ -213,7 +213,11 @@ export function computeLeaderboardAndSnapshot(input: ComputeLeaderboardInput): {
     let solvedWeek = 0;
     let solvedPrevWeek = 0;
     let solvedMonth = 0;
-    const solvedAllTime = allSubmissions.length;
+    // LeetCode's public recent submission feed only returns the latest 20 solves.
+    // Use its profile totals for lifetime counts so older solves still contribute
+    // to the overall problem count. Date based metrics below still require a
+    // submission timestamp and therefore use the retained submission history.
+    let solvedAllTime = allSubmissions.length;
 
     let solvedCfToday = 0;
     let solvedCfWeek = 0;
@@ -426,6 +430,20 @@ export function computeLeaderboardAndSnapshot(input: ComputeLeaderboardInput): {
           xp: round1(prevDay.xp + appliedContestBonus),
         });
       }
+    }
+
+    if (store.lcTotalSolved !== null && store.lcTotalSolved !== undefined) {
+      solvedLcAllTime = Math.max(solvedLcAllTime, store.lcTotalSolved);
+      solvedAllTime = Math.max(allSubmissions.length, solvedCfAllTime + store.lcTotalSolved);
+    }
+    if (store.lcEasySolved !== null && store.lcEasySolved !== undefined) {
+      difficultyBreakdown.lc.easy = store.lcEasySolved;
+    }
+    if (store.lcMediumSolved !== null && store.lcMediumSolved !== undefined) {
+      difficultyBreakdown.lc.medium = store.lcMediumSolved;
+    }
+    if (store.lcHardSolved !== null && store.lcHardSolved !== undefined) {
+      difficultyBreakdown.lc.hard = store.lcHardSolved;
     }
 
     // Active Day = >= 1 unique accepted submission in IST day
