@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-02T01:48:51.870Z",
+  "generatedAt": "2027-01-02T09:51:18.140Z",
   "istDate": "2027-01-02",
   "weekStart": "2026-12-28",
   "syncStatus": {
-    "lastSuccessfulSync": "2027-01-02T01:48:51.870Z",
+    "lastSuccessfulSync": "2027-01-02T09:51:18.140Z",
     "status": "ok",
     "cfApiOk": true,
     "lcApiOk": true,
@@ -34,28 +34,36 @@
   },
   "summary": {
     "totalMembers": 1,
-    "activeTodayCount": 0,
-    "activeTodayNames": [],
+    "activeTodayCount": 1,
+    "activeTodayNames": [
+      "Sachin Maurya"
+    ],
     "activeThisWeekCount": 1,
     "weeklyParticipationPct": 100,
-    "totalSolvedAllTime": 456,
-    "totalXpToday": 0,
-    "totalXpWeek": 35
+    "totalSolvedAllTime": 460,
+    "totalXpToday": 6,
+    "totalXpWeek": 41
   },
   "awards": {
     "weeklyMvp": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 35,
-      "label": "35 XP",
-      "subtitle": "16 solved this week"
+      "value": 41,
+      "label": "41 XP",
+      "subtitle": "20 solved this week"
     },
-    "biggestClimber": null,
+    "biggestClimber": {
+      "id": "sachin-maurya",
+      "name": "Sachin Maurya",
+      "value": 3,
+      "label": "+3 XP",
+      "subtitle": "vs 38 XP last week"
+    },
     "ironStreak": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 6,
-      "label": "6d streak",
+      "value": 7,
+      "label": "7d streak",
       "subtitle": "Longest: 47d"
     },
     "personalBest": {
@@ -68,9 +76,9 @@
     "consistencyAward": {
       "id": "sachin-maurya",
       "name": "Sachin Maurya",
-      "value": 5,
-      "label": "5/7 days",
-      "subtitle": "35 XP earned"
+      "value": 6,
+      "label": "6/7 days",
+      "subtitle": "41 XP earned"
     },
     "comebackAward": null
   },
@@ -89,15 +97,15 @@
       "lcMediumSolved": null,
       "lcHardSolved": null,
       "xp": {
-        "today": 0,
-        "week": 35,
+        "today": 6,
+        "week": 41,
         "prevWeek": 38,
-        "month": 6,
-        "allTime": 1190.5,
-        "cfToday": 0,
-        "cfWeek": 35,
-        "cfMonth": 6,
-        "cfAllTime": 1190.5,
+        "month": 12,
+        "allTime": 1196.5,
+        "cfToday": 6,
+        "cfWeek": 41,
+        "cfMonth": 12,
+        "cfAllTime": 1196.5,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -108,15 +116,15 @@
         "diminishingReducedToday": false
       },
       "solved": {
-        "today": 0,
-        "week": 16,
+        "today": 4,
+        "week": 20,
         "prevWeek": 14,
-        "month": 2,
-        "allTime": 456,
-        "cfToday": 0,
-        "cfWeek": 16,
-        "cfMonth": 2,
-        "cfAllTime": 456,
+        "month": 6,
+        "allTime": 460,
+        "cfToday": 4,
+        "cfWeek": 20,
+        "cfMonth": 6,
+        "cfAllTime": 460,
         "lcToday": 0,
         "lcWeek": 0,
         "lcMonth": 0,
@@ -124,8 +132,8 @@
       },
       "difficultyBreakdown": {
         "cf": {
-          "le1000": 271,
-          "r1100_1300": 118,
+          "le1000": 274,
+          "r1100_1300": 119,
           "r1400_1500": 37,
           "r1600_1800": 25,
           "r1900Plus": 5
@@ -138,12 +146,12 @@
       },
       "personalBestWeeklyXp": 80.5,
       "isNewPersonalBest": false,
-      "activeDaysThisWeek": 5,
+      "activeDaysThisWeek": 6,
       "contestsParticipated": 27,
       "streak": {
-        "current": 6,
+        "current": 7,
         "longest": 47,
-        "activeToday": false
+        "activeToday": true
       },
       "activityCalendar": [
         {
@@ -1363,8 +1371,8 @@
         },
         {
           "date": "2027-01-02",
-          "count": 0,
-          "xp": 0
+          "count": 4,
+          "xp": 6
         }
       ],
       "milestones": [
@@ -1380,6 +1388,82 @@
         "5+ Active Days/Wk"
       ],
       "recentSubmissions": [
+        {
+          "problemKey": "codeforces:1272C",
+          "platform": "codeforces",
+          "problemId": "1272C",
+          "title": "Yet Another Broken Keyboard",
+          "url": "https://codeforces.com/problemset/problem/1272/C",
+          "rating": 1200,
+          "difficulty": "1200",
+          "timestamp": 1798865459000,
+          "istDate": "2027-01-02",
+          "baseXp": 3,
+          "effectiveXp": 3,
+          "bonusXp": 0,
+          "xpEarned": 3,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:1272A",
+          "platform": "codeforces",
+          "problemId": "1272A",
+          "title": "Three Friends",
+          "url": "https://codeforces.com/problemset/problem/1272/A",
+          "rating": 900,
+          "difficulty": "900",
+          "timestamp": 1798864710000,
+          "istDate": "2027-01-02",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:1351A",
+          "platform": "codeforces",
+          "problemId": "1351A",
+          "title": "A+B (Trial Problem)",
+          "url": "https://codeforces.com/problemset/problem/1351/A",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1798863166000,
+          "istDate": "2027-01-02",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
+        {
+          "problemKey": "codeforces:1923A",
+          "platform": "codeforces",
+          "problemId": "1923A",
+          "title": "Moving Chips",
+          "url": "https://codeforces.com/problemset/problem/1923/A",
+          "rating": 800,
+          "difficulty": "800",
+          "timestamp": 1798863007000,
+          "istDate": "2027-01-02",
+          "baseXp": 1,
+          "effectiveXp": 1,
+          "bonusXp": 0,
+          "xpEarned": 1,
+          "isDiminished": false,
+          "isPotd": false,
+          "isUpsolve": false,
+          "peersSolved": []
+        },
         {
           "problemKey": "codeforces:1736B",
           "platform": "codeforces",
@@ -1580,82 +1664,6 @@
           "difficulty": "Unrated",
           "timestamp": 1798690652000,
           "istDate": "2026-12-31",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:1560A",
-          "platform": "codeforces",
-          "problemId": "1560A",
-          "title": "Dislike of Threes",
-          "url": "https://codeforces.com/problemset/problem/1560/A",
-          "rating": 800,
-          "difficulty": "800",
-          "timestamp": 1798644506000,
-          "istDate": "2026-12-30",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:1791D",
-          "platform": "codeforces",
-          "problemId": "1791D",
-          "title": "Distinct Split",
-          "url": "https://codeforces.com/problemset/problem/1791/D",
-          "rating": 1000,
-          "difficulty": "1000",
-          "timestamp": 1798624396000,
-          "istDate": "2026-12-30",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:2301B",
-          "platform": "codeforces",
-          "problemId": "2301B",
-          "title": "Eating Contest",
-          "url": "https://codeforces.com/problemset/problem/2301/B",
-          "rating": 800,
-          "difficulty": "800",
-          "timestamp": 1798556147000,
-          "istDate": "2026-12-29",
-          "baseXp": 1,
-          "effectiveXp": 1,
-          "bonusXp": 0,
-          "xpEarned": 1,
-          "isDiminished": false,
-          "isPotd": false,
-          "isUpsolve": false,
-          "peersSolved": []
-        },
-        {
-          "problemKey": "codeforces:2301A",
-          "platform": "codeforces",
-          "problemId": "2301A",
-          "title": "Deletion Game",
-          "url": "https://codeforces.com/problemset/problem/2301/A",
-          "rating": 800,
-          "difficulty": "800",
-          "timestamp": 1798555466000,
-          "istDate": "2026-12-29",
           "baseXp": 1,
           "effectiveXp": 1,
           "bonusXp": 0,

@@ -3646,5 +3646,37 @@
     "url": "https://codeforces.com/problemset/problem/1076/B",
     "rating": 1200,
     "difficulty": "1200"
+  },
+  "codeforces:1272C": {
+    "platform": "codeforces",
+    "problemId": "1272C",
+    "title": "Yet Another Broken Keyboard",
+    "url": "https://codeforces.com/problemset/problem/1272/C",
+    "rating": 1200,
+    "difficulty": "1200"
+  },
+  "codeforces:1272A": {
+    "platform": "codeforces",
+    "problemId": "1272A",
+    "title": "Three Friends",
+    "url": "https://codeforces.com/problemset/problem/1272/A",
+    "rating": 900,
+    "difficulty": "900"
+  },
+  "codeforces:1351A": {
+    "platform": "codeforces",
+    "problemId": "1351A",
+    "title": "A+B (Trial Problem)",
+    "url": "https://codeforces.com/problemset/problem/1351/A",
+    "rating": 800,
+    "difficulty": "800"
+  },
+  "codeforces:1923A": {
+    "platform": "codeforces",
+    "problemId": "1923A",
+    "title": "Moving Chips",
+    "url": "https://codeforces.com/problemset/problem/1923/A",
+    "rating": 800,
+    "difficulty": "800"
   }
 }

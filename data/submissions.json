@@ -5472,6 +5472,54 @@
         "istDate": "2027-01-01",
         "participantType": "PRACTICE",
         "contestId": 1076
+      },
+      "codeforces:1272C": {
+        "platform": "codeforces",
+        "problemId": "1272C",
+        "title": "Yet Another Broken Keyboard",
+        "url": "https://codeforces.com/problemset/problem/1272/C",
+        "rating": 1200,
+        "difficulty": "1200",
+        "timestamp": 1798865459000,
+        "istDate": "2027-01-02",
+        "participantType": "PRACTICE",
+        "contestId": 1272
+      },
+      "codeforces:1272A": {
+        "platform": "codeforces",
+        "problemId": "1272A",
+        "title": "Three Friends",
+        "url": "https://codeforces.com/problemset/problem/1272/A",
+        "rating": 900,
+        "difficulty": "900",
+        "timestamp": 1798864710000,
+        "istDate": "2027-01-02",
+        "participantType": "PRACTICE",
+        "contestId": 1272
+      },
+      "codeforces:1351A": {
+        "platform": "codeforces",
+        "problemId": "1351A",
+        "title": "A+B (Trial Problem)",
+        "url": "https://codeforces.com/problemset/problem/1351/A",
+        "rating": 800,
+        "difficulty": "800",
+        "timestamp": 1798863166000,
+        "istDate": "2027-01-02",
+        "participantType": "PRACTICE",
+        "contestId": 1351
+      },
+      "codeforces:1923A": {
+        "platform": "codeforces",
+        "problemId": "1923A",
+        "title": "Moving Chips",
+        "url": "https://codeforces.com/problemset/problem/1923/A",
+        "rating": 800,
+        "difficulty": "800",
+        "timestamp": 1798863007000,
+        "istDate": "2027-01-02",
+        "participantType": "PRACTICE",
+        "contestId": 1923
       }
     },
     "contests": {
